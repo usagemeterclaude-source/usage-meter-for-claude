@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réinitialiser gratuitement sa limite Claude : mode d'emploi</title>
+<meta name="description" content="Une réinitialisation de limite rétablit gratuitement votre utilisation Claude (5 h ou semaine). Qui y a droit, « Reset for free » dans Settings → Usage, Fable.">
+<link rel="canonical" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/reinitialisation-gratuite-limite-claude.html">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Réinitialiser gratuitement sa limite Claude : mode d'emploi">
+<meta property="og:description" content="Une réinitialisation de limite rétablit gratuitement votre utilisation Claude (5 h ou semaine). Qui y a droit, « Reset for free » dans Settings → Usage, Fable.">
+<meta property="og:url" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/reinitialisation-gratuite-limite-claude.html">
+<meta property="og:image" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Réinitialiser gratuitement sa limite Claude : mode d'emploi","description":"Une réinitialisation de limite rétablit gratuitement votre utilisation Claude (5 h ou semaine). Qui y a droit, « Reset for free » dans Settings → Usage, Fable.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","image":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/"},"mainEntityOfPage":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/reinitialisation-gratuite-limite-claude.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce qu'une réinitialisation de limite Claude ?","acceptedAnswer":{"@type":"Answer","text":"Une réinitialisation de limite est une recharge gratuite de votre utilisation qu'Anthropic accorde de temps en temps aux offres payantes éligibles. Selon son type, elle remet à son maximum votre limite de session de 5 heures, votre limite hebdomadaire ou votre utilisation hebdomadaire de Fable."}},{"@type":"Question","name":"Comment utiliser une réinitialisation de limite gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Ouvrez Settings → Usage sur claude.ai, dans Claude Desktop ou dans l'application mobile, cliquez sur « Reset for free » dans la section Limit resets, puis confirmez. Le même bouton apparaît aussi dans le message qui s'affiche lorsque vous atteignez une limite."}},{"@type":"Question","name":"Puis-je utiliser une réinitialisation de limite dans Claude Code ?","acceptedAnswer":{"@type":"Answer","text":"Le bouton « Reset for free » n'est pas disponible dans Claude Code dans le terminal ou l'IDE. Utilisez-le sur claude.ai, dans Claude Desktop ou dans l'application mobile – l'utilisation rétablie s'applique alors aussi dans Claude Code, car les limites sont partagées."}},{"@type":"Question","name":"Les réinitialisations de limite expirent-elles ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Si une réinitialisation a une date d'expiration, elle est indiquée dans Settings → Usage, et une réinitialisation non utilisée devient caduque après cette date. Elle n'est plus disponible non plus si vous passez à une offre inférieure ou résiliez avant de l'utiliser."}},{"@type":"Question","name":"L'offre gratuite reçoit-elle des réinitialisations de limite ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les réinitialisations de lancement Fable actuelles sont attribuées aux offres Pro, Max, Ultra et Team (et aux sièges premium des offres Enterprise historiques par siège) ; l'offre gratuite n'est pas éligible."}}]}]</script>
+<style>
+  :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: radial-gradient(circle at 85% 0, rgba(217,119,87,.25), transparent 35%) no-repeat, var(--bg); color: var(--text); font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; line-height: 1.65; }
+  a { color: var(--accent2); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; gap: 10px; padding: 22px 0; font-weight: 600; }
+  nav a.home { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+  nav img { width: 30px; height: 30px; }
+  nav .links { margin-left: auto; display: flex; gap: 22px; font-size: 14px; font-weight: 400; }
+  nav .links a { color: var(--muted); text-decoration: none; }
+  header { padding: 30px 0 10px; }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.8px; color: #fff; }
+  h1 em, h2 em { font-style: normal; color: var(--accent2); }
+  .meta { color: var(--dim); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 26px; color: #fff; margin: 42px 0 12px; letter-spacing: -.3px; }
+  h3 { font-size: 19px; color: #fff; margin: 24px 0 8px; }
+  p, li { font-size: 17px; }
+  p { margin: 12px 0; }
+  ol, ul { padding-left: 24px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  code, kbd { background: #2e2a26; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font-size: 15px; color: #fff; font-family: Consolas, 'SF Mono', monospace; }
+  .answer { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0; }
+  .answer b { color: #fff; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: #fff; font-weight: 600; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; margin: 36px 0; display: flex; gap: 24px; align-items: center; }
+  .cta img { width: 200px; height: auto; border-radius: 10px; box-shadow: 0 16px 40px rgba(0,0,0,.5); flex: none; }
+  .cta h2 { margin-top: 0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn { display: inline-block; border-radius: 10px; padding: 11px 18px; font-weight: 700; text-decoration: none; color: #fff; border: 1px solid #6b5f55; font-size: 15px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { color: var(--dim); font-size: 13px; padding: 36px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; } h2 { font-size: 22px; }
+    nav .links { display: none; }
+    .cta { flex-direction: column; text-align: center; }
+    .cta .btns { justify-content: center; }
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; font-size: 13px; }
+  .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line, #34302b); border-radius: 999px; color: var(--muted, #cfc9bf); text-decoration: none; }
+  .langs span { color: var(--fg, #fff); border-color: var(--accent, #d97757); }
+</style>
+<link rel="alternate" hreflang="en" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html">
+<link rel="alternate" hreflang="sk" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/bezplatny-reset-limitu-claude.html">
+<link rel="alternate" hreflang="cs" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/bezplatny-reset-limitu-claude.html">
+<link rel="alternate" hreflang="de" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-zuruecksetzung-limit-reset.html">
+<link rel="alternate" hreflang="it" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/it/reset-gratuito-limite-claude.html">
+<link rel="alternate" hreflang="fr" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/reinitialisation-gratuite-limite-claude.html">
+<link rel="alternate" hreflang="x-default" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html">
+</head>
+<body>
+<div class="wrap">
+<nav><a class="home" href="./"><img src="../assets/icon.png" alt="">Usage Meter for Claude</a>
+  <div class="links"><a href="./#features">Fonctionnalités</a><a href="comment-verifier-les-limites-de-claude.html">Vérifier vos limites</a><a href="./#faq">FAQ</a><a href="privacy.html">Confidentialité</a></div></nav>
+
+<header>
+  <h1><em>Réinitialisations de limite Claude :</em> comment en obtenir une gratuitement et l'utiliser</h1>
+  <p class="meta">Mis à jour le 2 décembre 2026 · 4 min de lecture</p>
+  <div class="langs"><a href="../claude-free-limit-reset.html" hreflang="en" lang="en">English</a><a href="../sk/bezplatny-reset-limitu-claude.html" hreflang="sk" lang="sk">Slovenčina</a><a href="../cs/bezplatny-reset-limitu-claude.html" hreflang="cs" lang="cs">Čeština</a><a href="../de/claude-zuruecksetzung-limit-reset.html" hreflang="de" lang="de">Deutsch</a><a href="../it/reset-gratuito-limite-claude.html" hreflang="it" lang="it">Italiano</a><span lang="fr">Français</span></div>
+</header>
+
+<div class="answer">
+  <b>En bref :</b> une <b>réinitialisation de limite</b> est une recharge gratuite de votre utilisation de Claude qu'Anthropic <b>accorde de temps en temps aux offres payantes éligibles</b>. Pour l'utiliser, ouvrez <b>Settings → Usage</b> sur claude.ai, dans Claude Desktop ou dans l'application mobile et cliquez sur <b>« Reset for free »</b> dans la section <b>Limit resets</b>. Vous pouvez l'utiliser à tout moment avant qu'elle n'<b>expire</b> – inutile d'attendre d'avoir atteint la limite.
+</div>
+
+<h2>Ce que fait une réinitialisation de limite</h2>
+<p>Les offres Claude comportent une limite de session de 5 heures et des limites hebdomadaires (voir <a href="quand-la-limite-claude-se-reinitialise.html">quand la limite d'utilisation de Claude se réinitialise</a>). Une réinitialisation de limite remet immédiatement l'une d'elles à son maximum. Il en existe trois types :</p>
+<table>
+  <tr><th>Réinitialisation</th><th>Ce qu'elle rétablit</th></tr>
+  <tr><td>Réinitialisation de 5 heures</td><td>Votre limite de session de 5 heures est entièrement rétablie.</td></tr>
+  <tr><td>Réinitialisation hebdomadaire</td><td>Votre limite d'utilisation hebdomadaire est entièrement rétablie.</td></tr>
+  <tr><td>Réinitialisation de la limite Fable</td><td>L'utilisation hebdomadaire que vous avez consacrée aux modèles Fable vous est rendue (l'utilisation des autres modèles reste inchangée). Si votre compte a une limite de 5 heures, celle-ci est aussi entièrement rétablie.</td></tr>
+</table>
+<p>Une réinitialisation n'augmente pas vos limites – elle rétablit l'utilisation dans le cadre de vos limites existantes. Une fois utilisée, elle ne peut pas être annulée, et votre réinitialisation hebdomadaire habituelle reste au même jour et à la même heure.</p>
+
+<h2>Comment utiliser une réinitialisation gratuite</h2>
+<ol>
+  <li>Ouvrez <b>Settings → Usage</b> (claude.ai/settings/usage) sur le web, dans Claude Desktop ou dans l'application mobile Claude.</li>
+  <li>Dans la section <b>Limit resets</b>, cliquez sur <b>« Reset for free »</b>.</li>
+  <li>Confirmez en cliquant à nouveau sur <b>« Reset for free »</b>.</li>
+</ol>
+<p>Le même bouton apparaît aussi dans le message qui s'affiche lorsque vous atteignez une limite.</p>
+<p><b>Claude Code :</b> le bouton n'est pas disponible dans Claude Code dans le terminal ou l'IDE. Utilisez-le dans un navigateur, l'application de bureau ou sur votre téléphone – l'utilisation rétablie s'applique alors aussi dans Claude Code, car tous partagent les mêmes limites (pour en savoir plus : <a href="limites-claude-code.html">Limites d'utilisation de Claude Code</a>).</p>
+
+<h2>Qui reçoit des réinitialisations de limite, et à quelle fréquence</h2>
+<p>Anthropic accorde des réinitialisations de limite <b>de temps en temps</b> aux offres éligibles – il n'y a pas de calendrier fixe. L'exemple actuel est l'<b>offre de lancement de Claude Fable 5.2</b> (à partir du 9 novembre 2026) :</p>
+<ul>
+  <li><b>Max, Ultra, les sièges Team premium et les sièges premium des offres Enterprise historiques par siège</b> reçoivent une à trois réinitialisations de la limite Fable, selon l'ancienneté de leur abonnement : moins de six mois – une, de six à 12 mois – deux, plus de 12 mois – trois. Elles expirent le <b>8 mars 2027</b> à 23:59 PT.</li>
+  <li>Les <b>offres Pro et les sièges Team standard</b> ont reçu une semaine de modèles Fable incluse (jusqu'à 50 % des limites hebdomadaires) ainsi qu'une réinitialisation de la limite Fable, qui a expiré le 16 novembre 2026.</li>
+  <li>L'<b>offre gratuite (Free)</b>, les sièges standard des offres Enterprise historiques par siège et les offres Enterprise en libre-service ou facturées à l'usage ne sont pas éligibles.</li>
+</ul>
+<p>Les réinitialisations de lancement ont été attribuées aux comptes ayant une facturation payante avant le 9 novembre 2026 à 10:00 PT. Les réinitialisations n'ont aucune valeur monétaire et ne sont pas transférables.</p>
+
+<h2>Ne laissez pas une réinitialisation expirer</h2>
+<ul>
+  <li>Si une réinitialisation a une date d'expiration, vous la trouverez dans <b>Settings → Usage</b> ; une réinitialisation non utilisée devient caduque après cette date et cette heure.</li>
+  <li>Si vous <b>passez à une offre inférieure ou résiliez</b> avant de l'utiliser, elle n'est plus disponible.</li>
+  <li>Une réinitialisation ne rembourse pas l'utilisation supplémentaire déjà facturée et ne modifie pas votre solde de crédits d'utilisation.</li>
+</ul>
+<p>Bons moments pour en utiliser une : juste avant une longue session Claude Code, ou lorsque votre limite hebdomadaire s'épuise quelques jours avant la réinitialisation hebdomadaire. Si la limite s'épuise sans cesse, il vaut aussi la peine de lire <a href="pourquoi-la-limite-claude-est-atteinte-si-vite.html">pourquoi la limite Claude est atteinte si vite</a>.</p>
+
+<div class="cta">
+  <img src="../assets/popup.png" alt="Fenêtre contextuelle de Usage Meter for Claude affichant la consommation de session et hebdomadaire avec les heures de réinitialisation">
+  <div>
+    <h2>Un rappel <em>avant qu'une réinitialisation gratuite n'expire</em></h2>
+    <p><b>Usage Meter for Claude</b> est une extension de navigateur gratuite qui affiche votre consommation Claude sur l'icône de la barre d'outils. Elle vous indique quand vous disposez d'une réinitialisation de limite gratuite et vous le rappelle avant qu'elle n'expire, pour qu'elle ne reste pas inutilisée – avec en plus les limites de session et hebdomadaires, leurs heures de réinitialisation et une prévision du moment où vous serez à court.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Chrome</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Microsoft Edge</a>
+      <a class="btn" href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a>
+    </div>
+    <p class="note">Fonctionne avec Claude Pro, Max et Team. Rien n'est envoyé au développeur – vos données restent dans votre navigateur.</p>
+  </div>
+</div>
+
+<h2>Questions fréquentes</h2>
+<h3>Qu'est-ce qu'une réinitialisation de limite Claude ?</h3>
+<p>Une réinitialisation de limite est une recharge gratuite de votre utilisation qu'Anthropic accorde de temps en temps aux offres payantes éligibles. Selon son type, elle remet à son maximum votre limite de session de 5 heures, votre limite hebdomadaire ou votre utilisation hebdomadaire de Fable.</p>
+<h3>Comment utiliser une réinitialisation de limite gratuite ?</h3>
+<p>Ouvrez Settings → Usage sur claude.ai, dans Claude Desktop ou dans l'application mobile, cliquez sur « Reset for free » dans la section Limit resets, puis confirmez. Le même bouton apparaît aussi dans le message qui s'affiche lorsque vous atteignez une limite.</p>
+<h3>Puis-je utiliser une réinitialisation de limite dans Claude Code ?</h3>
+<p>Le bouton « Reset for free » n'est pas disponible dans Claude Code dans le terminal ou l'IDE. Utilisez-le sur claude.ai, dans Claude Desktop ou dans l'application mobile – l'utilisation rétablie s'applique alors aussi dans Claude Code, car les limites sont partagées.</p>
+<h3>Les réinitialisations de limite expirent-elles ?</h3>
+<p>Oui. Si une réinitialisation a une date d'expiration, elle est indiquée dans Settings → Usage, et une réinitialisation non utilisée devient caduque après cette date. Elle n'est plus disponible non plus si vous passez à une offre inférieure ou résiliez avant de l'utiliser.</p>
+<h3>L'offre gratuite reçoit-elle des réinitialisations de limite ?</h3>
+<p>Non. Les réinitialisations de lancement Fable actuelles sont attribuées aux offres Pro, Max, Ultra et Team (et aux sièges premium des offres Enterprise historiques par siège) ; l'offre gratuite n'est pas éligible.</p>
+
+<p class="note" style="margin-top:30px">Sources (en anglais) : Centre d'aide Claude – <a href="https://support.claude.com/en/articles/17007452" rel="nofollow">What is a limit reset?</a>, <a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers" rel="nofollow">Claude Fable 5.2 launch offers</a>, <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow">How do usage and length limits work?</a>.</p>
+
+<footer>
+  <p><a href="./">Usage Meter for Claude</a> · <a href="comment-verifier-les-limites-de-claude.html">Comment vérifier vos limites d'utilisation de Claude</a> · <a href="pourquoi-la-limite-claude-est-atteinte-si-vite.html">Pourquoi la limite Claude est atteinte si vite</a> · <a href="comparatif-claude-pro-max-ultra.html">Claude Pro, Max ou Ultra : le comparatif</a> · <a href="limites-claude-code.html">Limites d'utilisation de Claude Code</a> · <a href="quand-la-limite-claude-se-reinitialise.html">Quand la limite Claude se réinitialise</a> · <a href="privacy.html">Politique de confidentialité</a> · <a href="../feedback.html?t=idea&amp;l=fr">Suggérer une amélioration</a> · <a href="mailto:usagemeter.claude@gmail.com">usagemeter.claude@gmail.com</a></p>
+  <p style="margin-top:8px">Extension et guide non officiels, sans lien avec Anthropic ni approuvés par Anthropic. Claude est une marque déposée d'Anthropic, PBC.</p>
+</footer>
+</div>
+</body>
+</html>

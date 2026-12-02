@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obnovenie limitu Claude: ako ho získať a použiť zadarmo</title>
+<meta name="description" content="Obnovenie limitu vám zadarmo doplní 5-hodinový alebo týždenný limit v Claude. Ktoré plány ho dostanú, ako ho použiť v Settings → Usage a kedy vyprší.">
+<link rel="canonical" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/bezplatny-reset-limitu-claude.html">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Obnovenie limitu Claude: ako ho získať a použiť zadarmo">
+<meta property="og:description" content="Obnovenie limitu vám zadarmo doplní 5-hodinový alebo týždenný limit v Claude. Ktoré plány ho dostanú, ako ho použiť v Settings → Usage a kedy vyprší.">
+<meta property="og:url" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/bezplatny-reset-limitu-claude.html">
+<meta property="og:image" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Obnovenie limitu Claude: ako ho získať a použiť zadarmo","description":"Obnovenie limitu vám zadarmo doplní 5-hodinový alebo týždenný limit v Claude. Ktoré plány ho dostanú, ako ho použiť v Settings → Usage a kedy vyprší.","inLanguage":"sk","datePublished":"2026-12-02","dateModified":"2026-12-02","image":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/"},"mainEntityOfPage":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/bezplatny-reset-limitu-claude.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Čo je obnovenie limitu v Claude?","acceptedAnswer":{"@type":"Answer","text":"Obnovenie limitu (limit reset) je bezplatné doplnenie vašej spotreby, ktoré Anthropic občas dá oprávneným plateným plánom. Podľa druhu vráti na plnú hodnotu váš 5-hodinový limit relácie, týždenný limit alebo týždennú spotrebu pre Fable."}},{"@type":"Question","name":"Ako použijem bezplatné obnovenie limitu?","acceptedAnswer":{"@type":"Answer","text":"Otvorte Settings → Usage na claude.ai, v Claude Desktop alebo v mobilnej aplikácii, v sekcii Limit resets kliknite na \"Reset for free\" a potvrďte. To isté tlačidlo sa zobrazí aj v správe, ktorú uvidíte, keď narazíte na limit."}},{"@type":"Question","name":"Môžem obnovenie limitu použiť v Claude Code?","acceptedAnswer":{"@type":"Answer","text":"Tlačidlo \"Reset for free\" nie je dostupné v Claude Code v termináli ani v IDE. Použite ho na claude.ai, v Claude Desktop alebo v mobilnej aplikácii – obnovená spotreba potom platí aj v Claude Code, pretože limity sú spoločné."}},{"@type":"Question","name":"Vyprší obnovenie limitu?","acceptedAnswer":{"@type":"Answer","text":"Áno. Ak má obnovenie dátum vypršania, zobrazuje sa v Settings → Usage a nepoužité obnovenie potom prepadne. Nebude dostupné ani vtedy, ak pred jeho použitím prejdete na nižší plán alebo predplatné zrušíte."}},{"@type":"Question","name":"Dostane obnovenie limitu aj plán Free?","acceptedAnswer":{"@type":"Answer","text":"Nie. Aktuálne obnovenia pri spustení Fable dostávajú plány Pro, Max, Ultra a Team (a prémiové licencie v starších plánoch Enterprise založených na licenciách); plán Free nárok nemá."}}]}]</script>
+<style>
+  :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: radial-gradient(circle at 85% 0, rgba(217,119,87,.25), transparent 35%) no-repeat, var(--bg); color: var(--text); font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; line-height: 1.65; }
+  a { color: var(--accent2); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; gap: 10px; padding: 22px 0; font-weight: 600; }
+  nav a.home { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+  nav img { width: 30px; height: 30px; }
+  nav .links { margin-left: auto; display: flex; gap: 22px; font-size: 14px; font-weight: 400; }
+  nav .links a { color: var(--muted); text-decoration: none; }
+  header { padding: 30px 0 10px; }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.8px; color: #fff; }
+  h1 em, h2 em { font-style: normal; color: var(--accent2); }
+  .meta { color: var(--dim); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 26px; color: #fff; margin: 42px 0 12px; letter-spacing: -.3px; }
+  h3 { font-size: 19px; color: #fff; margin: 24px 0 8px; }
+  p, li { font-size: 17px; }
+  p { margin: 12px 0; }
+  ol, ul { padding-left: 24px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  code, kbd { background: #2e2a26; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font-size: 15px; color: #fff; font-family: Consolas, 'SF Mono', monospace; }
+  .answer { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0; }
+  .answer b { color: #fff; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: #fff; font-weight: 600; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; margin: 36px 0; display: flex; gap: 24px; align-items: center; }
+  .cta img { width: 200px; height: auto; border-radius: 10px; box-shadow: 0 16px 40px rgba(0,0,0,.5); flex: none; }
+  .cta h2 { margin-top: 0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn { display: inline-block; border-radius: 10px; padding: 11px 18px; font-weight: 700; text-decoration: none; color: #fff; border: 1px solid #6b5f55; font-size: 15px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { color: var(--dim); font-size: 13px; padding: 36px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; } h2 { font-size: 22px; }
+    nav .links { display: none; }
+    .cta { flex-direction: column; text-align: center; }
+    .cta .btns { justify-content: center; }
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; font-size: 13px; }
+  .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line, #34302b); border-radius: 999px; color: var(--muted, #cfc9bf); text-decoration: none; }
+  .langs span { color: var(--fg, #fff); border-color: var(--accent, #d97757); }
+</style>
+<link rel="alternate" hreflang="en" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html">
+<link rel="alternate" hreflang="sk" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/bezplatny-reset-limitu-claude.html">
+<link rel="alternate" hreflang="cs" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/bezplatny-reset-limitu-claude.html">
+<link rel="alternate" hreflang="de" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-zuruecksetzung-limit-reset.html">
+<link rel="alternate" hreflang="it" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/it/reset-gratuito-limite-claude.html">
+<link rel="alternate" hreflang="fr" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/reinitialisation-gratuite-limite-claude.html">
+<link rel="alternate" hreflang="x-default" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html">
+</head>
+<body>
+<div class="wrap">
+<nav><a class="home" href="./"><img src="../assets/icon.png" alt="">Usage Meter for Claude</a>
+  <div class="links"><a href="./#features">Funkcie</a><a href="ako-zistit-limity-claude.html">Ako zistiť limity</a><a href="./#faq">Časté otázky</a><a href="privacy.html">Súkromie</a></div></nav>
+
+<header>
+  <h1><em>Obnovenie limitu v Claude:</em> ako ho získať a použiť zadarmo</h1>
+  <p class="meta">Aktualizované 2. decembra 2026 · 4 min čítania</p>
+  <div class="langs"><a href="../claude-free-limit-reset.html" hreflang="en" lang="en">English</a><span lang="sk">Slovenčina</span><a href="../cs/bezplatny-reset-limitu-claude.html" hreflang="cs" lang="cs">Čeština</a><a href="../de/claude-zuruecksetzung-limit-reset.html" hreflang="de" lang="de">Deutsch</a><a href="../it/reset-gratuito-limite-claude.html" hreflang="it" lang="it">Italiano</a><a href="../fr/reinitialisation-gratuite-limite-claude.html" hreflang="fr" lang="fr">Français</a></div>
+</header>
+
+<div class="answer">
+  <b>Stručne:</b> <b>obnovenie limitu</b> (limit reset) je bezplatné doplnenie vašej spotreby v Claude, ktoré Anthropic <b>občas dá oprávneným plateným plánom</b>. Ak ho chcete použiť, otvorte <b>Settings → Usage</b> na claude.ai, v Claude Desktop alebo v mobilnej aplikácii a v sekcii <b>Limit resets</b> kliknite na <b>„Reset for free“</b>. Použiť ho môžete kedykoľvek predtým, než <b>vyprší</b> – nemusíte čakať, kým narazíte na limit.
+</div>
+
+<h2>Čo obnovenie limitu urobí</h2>
+<p>Plány Claude majú 5-hodinový limit relácie a týždenné limity (pozri <a href="kedy-sa-resetuje-limit-claude.html">kedy sa resetuje limit v Claude</a>). Obnovenie limitu vráti jeden z nich hneď na plnú hodnotu. Existujú tri druhy:</p>
+<table>
+  <tr><th>Obnovenie</th><th>Čo obnoví</th></tr>
+  <tr><td>5-hodinové obnovenie</td><td>Váš 5-hodinový limit relácie sa vráti na plnú hodnotu.</td></tr>
+  <tr><td>Týždenné obnovenie</td><td>Váš týždenný limit sa vráti na plnú hodnotu.</td></tr>
+  <tr><td>Obnovenie limitu pre Fable</td><td>Vráti sa týždenná spotreba, ktorú ste minuli na modely Fable (spotreba na iných modeloch zostáva). Ak má váš účet 5-hodinový limit, doplní sa úplne aj ten.</td></tr>
+</table>
+<p>Obnovenie vaše limity nezvyšuje – obnoví spotrebu v rámci vašich existujúcich limitov. Po použití sa nedá vrátiť späť a vaše bežné týždenné obnovenie zostáva v obvyklý deň a čas.</p>
+
+<h2>Ako použiť bezplatné obnovenie</h2>
+<ol>
+  <li>Otvorte <b>Settings → Usage</b> (claude.ai/settings/usage) na webe, v Claude Desktop alebo v mobilnej aplikácii Claude.</li>
+  <li>V sekcii <b>Limit resets</b> kliknite na <b>„Reset for free“</b>.</li>
+  <li>Potvrďte opätovným kliknutím na <b>„Reset for free“</b>.</li>
+</ol>
+<p>To isté tlačidlo sa zobrazí aj v správe, ktorú uvidíte, keď narazíte na limit.</p>
+<p><b>Claude Code:</b> tlačidlo nie je dostupné v Claude Code v termináli ani v IDE. Použite ho v prehliadači, v aplikácii pre počítač alebo v telefóne – obnovená spotreba potom platí aj v Claude Code, pretože všetky zdieľajú tie isté limity (viac v článku <a href="limity-claude-code.html">Limity Claude Code</a>).</p>
+
+<h2>Kto dostane obnovenie limitu a ako často</h2>
+<p>Anthropic dáva obnovenia limitu oprávneným plánom <b>príležitostne</b> – pevný harmonogram neexistuje. Aktuálnym príkladom je <b>ponuka pri spustení Claude Fable 5.2</b> (od 9. novembra 2026):</p>
+<ul>
+  <li><b>Max, Ultra, prémiové licencie Team a prémiové licencie v starších plánoch Enterprise založených na licenciách</b> dostávajú jedno až tri obnovenia limitu pre Fable podľa toho, ako dlho majú predplatné: menej ako šesť mesiacov – jedno, šesť až 12 mesiacov – dve, viac ako 12 mesiacov – tri. Vypršia <b>8. marca 2027</b> o 23:59 PT.</li>
+  <li><b>Plány Pro a štandardné licencie Team</b> dostali týždeň modelov Fable v cene (do 50 % týždenných limitov) plus jedno obnovenie limitu pre Fable, ktoré vypršalo 16. novembra 2026.</li>
+  <li><b>Plán Free</b>, štandardné licencie v starších plánoch Enterprise založených na licenciách a samoobslužné plány Enterprise a plány Enterprise založené na spotrebe nárok nemajú.</li>
+</ul>
+<p>Obnovenia pri spustení dostali účty s plateným predplatným pred 9. novembrom 2026 o 10:00 PT. Obnovenia nemajú peňažnú hodnotu a nedajú sa previesť.</p>
+
+<h2>Nenechajte obnovenie vypršať</h2>
+<ul>
+  <li>Ak má obnovenie dátum vypršania, nájdete ho v <b>Settings → Usage</b>; nepoužité obnovenie po tomto dátume a čase prepadne.</li>
+  <li>Ak pred jeho použitím <b>prejdete na nižší plán alebo predplatné zrušíte</b>, už nebude dostupné.</li>
+  <li>Obnovenie nevracia peniaze za extra spotrebu, ktorá vám už bola vyúčtovaná, a nemení zostatok vašich kreditov na používanie.</li>
+</ul>
+<p>Vhodné chvíle na použitie: tesne pred dlhou reláciou v Claude Code alebo keď vám pár dní pred týždenným obnovením dochádza týždenný limit. Ak sa vám limit neustále míňa, oplatí sa prečítať aj článok <a href="preco-sa-limit-claude-minie-tak-rychlo.html">prečo sa limit v Claude minie tak rýchlo</a>.</p>
+
+<div class="cta">
+  <img src="../assets/popup.png" alt="Vyskakovacie okno Usage Meter for Claude so spotrebou relácie a týždňa a časmi obnovenia">
+  <div>
+    <h2>Pripomenutie <em>pred vypršaním bezplatného obnovenia</em></h2>
+    <p><b>Usage Meter for Claude</b> je bezplatné rozšírenie prehliadača, ktoré ukazuje vašu spotrebu v Claude na ikone v paneli nástrojov. Dá vám vedieť, keď máte bezplatné obnovenie limitu, a pripomenie vám ho pred vypršaním, aby nezostalo nevyužité – a k tomu limity relácie a týždenné limity s časmi obnovenia a predpoveď, kedy limit miniete.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Chrome</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Microsoft Edge</a>
+      <a class="btn" href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a>
+    </div>
+    <p class="note">Funguje s Claude Pro, Max a Team. Vývojárovi sa nič neposiela – vaše údaje zostávajú vo vašom prehliadači.</p>
+  </div>
+</div>
+
+<h2>Časté otázky</h2>
+<h3>Čo je obnovenie limitu v Claude?</h3>
+<p>Obnovenie limitu (limit reset) je bezplatné doplnenie vašej spotreby, ktoré Anthropic občas dá oprávneným plateným plánom. Podľa druhu vráti na plnú hodnotu váš 5-hodinový limit relácie, týždenný limit alebo týždennú spotrebu pre Fable.</p>
+<h3>Ako použijem bezplatné obnovenie limitu?</h3>
+<p>Otvorte Settings → Usage na claude.ai, v Claude Desktop alebo v mobilnej aplikácii, v sekcii Limit resets kliknite na „Reset for free“ a potvrďte. To isté tlačidlo sa zobrazí aj v správe, ktorú uvidíte, keď narazíte na limit.</p>
+<h3>Môžem obnovenie limitu použiť v Claude Code?</h3>
+<p>Tlačidlo „Reset for free“ nie je dostupné v Claude Code v termináli ani v IDE. Použite ho na claude.ai, v Claude Desktop alebo v mobilnej aplikácii – obnovená spotreba potom platí aj v Claude Code, pretože limity sú spoločné.</p>
+<h3>Vyprší obnovenie limitu?</h3>
+<p>Áno. Ak má obnovenie dátum vypršania, zobrazuje sa v Settings → Usage a nepoužité obnovenie potom prepadne. Nebude dostupné ani vtedy, ak pred jeho použitím prejdete na nižší plán alebo predplatné zrušíte.</p>
+<h3>Dostane obnovenie limitu aj plán Free?</h3>
+<p>Nie. Aktuálne obnovenia pri spustení Fable dostávajú plány Pro, Max, Ultra a Team (a prémiové licencie v starších plánoch Enterprise založených na licenciách); plán Free nárok nemá.</p>
+
+<p class="note" style="margin-top:30px">Zdroje (v angličtine): Centrum pomoci Claude – <a href="https://support.claude.com/en/articles/17007452" rel="nofollow">What is a limit reset?</a>, <a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers" rel="nofollow">Claude Fable 5.2 launch offers</a>, <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow">How do usage and length limits work?</a>.</p>
+
+<footer>
+  <p><a href="./">Usage Meter for Claude</a> · <a href="ako-zistit-limity-claude.html">Ako zistiť svoje limity v Claude</a> · <a href="preco-sa-limit-claude-minie-tak-rychlo.html">Prečo sa limit v Claude minie tak rýchlo</a> · <a href="porovnanie-claude-pro-max-ultra.html">Claude Pro vs Max vs Ultra</a> · <a href="limity-claude-code.html">Limity Claude Code</a> · <a href="kedy-sa-resetuje-limit-claude.html">Kedy sa resetuje limit v Claude</a> · <a href="privacy.html">Zásady ochrany súkromia</a> · <a href="../feedback.html?t=idea&amp;l=sk">Navrhnúť vylepšenie</a> · <a href="mailto:usagemeter.claude@gmail.com">usagemeter.claude@gmail.com</a></p>
+  <p style="margin-top:8px">Neoficiálne rozšírenie a návod, nie je prepojené so spoločnosťou Anthropic ani ňou schválené. Claude je ochranná známka spoločnosti Anthropic, PBC.</p>
+</footer>
+</div>
+</body>
+</html>

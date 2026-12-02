@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude-Zurücksetzung: Limit kostenlos zurücksetzen</title>
+<meta name="description" content="Eine Claude-Zurücksetzung füllt Ihr 5-Stunden- oder Wochenlimit kostenlos auf. Wer sie erhält, wie „Kostenlos zurücksetzen“ funktioniert und wann sie verfällt.">
+<link rel="canonical" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-zuruecksetzung-limit-reset.html">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude-Zurücksetzung: Limit kostenlos zurücksetzen">
+<meta property="og:description" content="Eine Claude-Zurücksetzung füllt Ihr 5-Stunden- oder Wochenlimit kostenlos auf. Wer sie erhält, wie „Kostenlos zurücksetzen“ funktioniert und wann sie verfällt.">
+<meta property="og:url" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-zuruecksetzung-limit-reset.html">
+<meta property="og:image" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Claude-Zurücksetzung: So erhalten und nutzen Sie eine kostenlose Zurücksetzung des Limits", "description": "Eine Claude-Zurücksetzung füllt Ihr 5-Stunden- oder Wochenlimit kostenlos auf. Wer sie erhält, wie „Kostenlos zurücksetzen“ unter Einstellungen → Nutzung funktioniert, Fable-Limit-Resets und wann sie verfallen.", "inLanguage": "de", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "image": "https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png", "author": {"@type": "Organization", "name": "Usage Meter for Claude", "url": "https://usagemeterclaude-source.github.io/usage-meter-for-claude/"}, "mainEntityOfPage": "https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-zuruecksetzung-limit-reset.html"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist eine Claude-Zurücksetzung (Limit-Reset)?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Zurücksetzung ist eine kostenlose Auffüllung Ihres Verbrauchs, die Anthropic berechtigten bezahlten Tarifen gelegentlich gewährt. Je nach Art ist danach Ihr 5-Stunden-Sitzungslimit, Ihr Wochenlimit oder Ihr wöchentlicher Fable-Verbrauch wieder voll."}}, {"@type": "Question", "name": "Wie setze ich mein Claude-Limit kostenlos zurück?", "acceptedAnswer": {"@type": "Answer", "text": "Öffnen Sie auf claude.ai, in Claude Desktop oder in der mobilen App Einstellungen → Nutzung, klicken Sie im Abschnitt mit den Zurücksetzungen auf „Kostenlos zurücksetzen“ und bestätigen Sie. Dieselbe Schaltfläche erscheint auch in der Meldung, die Sie beim Erreichen eines Limits sehen."}}, {"@type": "Question", "name": "Kann ich eine Zurücksetzung in Claude Code nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Die Schaltfläche „Kostenlos zurücksetzen“ gibt es in Claude Code im Terminal oder in der IDE nicht. Nutzen Sie sie auf claude.ai, in Claude Desktop oder in der mobilen App – der wiederhergestellte Verbrauch gilt dann auch in Claude Code, weil die Limits gemeinsam sind."}}, {"@type": "Question", "name": "Verfallen Zurücksetzungen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Hat eine Zurücksetzung ein Ablaufdatum, wird es unter Einstellungen → Nutzung angezeigt, und eine ungenutzte Zurücksetzung verfällt danach. Sie steht außerdem nicht mehr zur Verfügung, wenn Sie vor der Nutzung Ihren Tarif herabstufen oder kündigen."}}, {"@type": "Question", "name": "Erhält der Free-Tarif kostenlose Zurücksetzungen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die aktuellen Zurücksetzungen zum Fable-Start gehen an die Tarife Pro, Max, Ultra und Team (sowie Premium-Plätze in älteren platzbasierten Enterprise-Tarifen); der Free-Tarif ist nicht berechtigt."}}]}]</script>
+<style>
+  :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: radial-gradient(circle at 85% 0, rgba(217,119,87,.25), transparent 35%) no-repeat, var(--bg); color: var(--text); font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; line-height: 1.65; }
+  a { color: var(--accent2); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; gap: 10px; padding: 22px 0; font-weight: 600; }
+  nav a.home { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+  nav img { width: 30px; height: 30px; }
+  nav .links { margin-left: auto; display: flex; gap: 22px; font-size: 14px; font-weight: 400; }
+  nav .links a { color: var(--muted); text-decoration: none; }
+  header { padding: 30px 0 10px; }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.8px; color: #fff; }
+  h1 em, h2 em { font-style: normal; color: var(--accent2); }
+  .meta { color: var(--dim); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 26px; color: #fff; margin: 42px 0 12px; letter-spacing: -.3px; }
+  h3 { font-size: 19px; color: #fff; margin: 24px 0 8px; }
+  p, li { font-size: 17px; }
+  p { margin: 12px 0; }
+  ol, ul { padding-left: 24px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  code, kbd { background: #2e2a26; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font-size: 15px; color: #fff; font-family: Consolas, 'SF Mono', monospace; }
+  .answer { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0; }
+  .answer b { color: #fff; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: #fff; font-weight: 600; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; margin: 36px 0; display: flex; gap: 24px; align-items: center; }
+  .cta img { width: 200px; height: auto; border-radius: 10px; box-shadow: 0 16px 40px rgba(0,0,0,.5); flex: none; }
+  .cta h2 { margin-top: 0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn { display: inline-block; border-radius: 10px; padding: 11px 18px; font-weight: 700; text-decoration: none; color: #fff; border: 1px solid #6b5f55; font-size: 15px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { color: var(--dim); font-size: 13px; padding: 36px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; } h2 { font-size: 22px; }
+    nav .links { display: none; }
+    .cta { flex-direction: column; text-align: center; }
+    .cta .btns { justify-content: center; }
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; font-size: 13px; }
+  .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line, #34302b); border-radius: 999px; color: var(--muted, #cfc9bf); text-decoration: none; }
+  .langs span { color: var(--fg, #fff); border-color: var(--accent, #d97757); }
+</style>
+<link rel="alternate" hreflang="en" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html">
+<link rel="alternate" hreflang="sk" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/bezplatny-reset-limitu-claude.html">
+<link rel="alternate" hreflang="cs" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/bezplatny-reset-limitu-claude.html">
+<link rel="alternate" hreflang="de" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-zuruecksetzung-limit-reset.html">
+<link rel="alternate" hreflang="it" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/it/reset-gratuito-limite-claude.html">
+<link rel="alternate" hreflang="fr" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/reinitialisation-gratuite-limite-claude.html">
+<link rel="alternate" hreflang="x-default" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html">
+</head>
+<body>
+<div class="wrap">
+<nav><a class="home" href="./"><img src="../assets/icon.png" alt="">Usage Meter for Claude</a>
+  <div class="links"><a href="./#features">Funktionen</a><a href="claude-nutzungslimits-pruefen.html">Limits prüfen</a><a href="./#faq">FAQ</a><a href="privacy.html">Datenschutz</a></div></nav>
+
+<header>
+  <h1><em>Claude-Zurücksetzung:</em> So erhalten und nutzen Sie eine kostenlose Zurücksetzung</h1>
+  <p class="meta">Aktualisiert am 2. Dezember 2026 · 4 Min. Lesezeit</p>
+  <div class="langs"><a href="../claude-free-limit-reset.html" hreflang="en" lang="en">English</a><a href="../sk/bezplatny-reset-limitu-claude.html" hreflang="sk" lang="sk">Slovenčina</a><a href="../cs/bezplatny-reset-limitu-claude.html" hreflang="cs" lang="cs">Čeština</a><span lang="de">Deutsch</span><a href="../it/reset-gratuito-limite-claude.html" hreflang="it" lang="it">Italiano</a><a href="../fr/reinitialisation-gratuite-limite-claude.html" hreflang="fr" lang="fr">Français</a></div>
+</header>
+
+<div class="answer">
+  <b>Kurz gesagt:</b> Eine <b>Claude-Zurücksetzung</b> (Limit-Reset) füllt Ihren Claude-Verbrauch kostenlos wieder auf – Anthropic gewährt sie <b>gelegentlich berechtigten bezahlten Tarifen</b>. Um Ihr Limit kostenlos zurückzusetzen, öffnen Sie auf claude.ai, in Claude Desktop oder in der mobilen App <b>Einstellungen → Nutzung</b> (Settings → Usage) und klicken im Abschnitt mit den Zurücksetzungen (Limit resets) auf <b>„Kostenlos zurücksetzen“</b> („Reset for free“). Sie können sie jederzeit nutzen, bevor sie <b>verfällt</b> – Sie müssen nicht warten, bis Sie das Limit erreichen.
+</div>
+
+<h2>Was eine Zurücksetzung bewirkt</h2>
+<p>Claude-Tarife haben ein 5-Stunden-Sitzungslimit und Wochenlimits (siehe <a href="wann-wird-das-claude-limit-zurueckgesetzt.html">Wann wird das Claude-Limit zurückgesetzt?</a>). Eine Zurücksetzung macht eines davon sofort wieder voll. Es gibt drei Arten:</p>
+<table>
+  <tr><th>Zurücksetzung</th><th>Was sie wiederherstellt</th></tr>
+  <tr><td>Fünf-Stunden-Reset</td><td>Ihr 5-Stunden-Sitzungslimit ist wieder voll.</td></tr>
+  <tr><td>Wöchentlicher Reset</td><td>Ihr wöchentliches Nutzungslimit ist wieder voll.</td></tr>
+  <tr><td>Fable-Limit-Reset</td><td>Der Wochenverbrauch, den Sie für Fable-Modelle aufgewendet haben, steht wieder zur Verfügung (der Verbrauch anderer Modelle bleibt). Hat Ihr Konto ein 5-Stunden-Limit, wird auch dieses vollständig aufgefüllt.</td></tr>
+</table>
+<p>Eine Zurücksetzung erhöht Ihre Limits nicht – sie stellt den Verbrauch innerhalb Ihrer bestehenden Limits wieder her. Einmal genutzt, lässt sie sich nicht rückgängig machen, und Ihr reguläres wöchentliches Zurücksetzen bleibt am gewohnten Tag zur gewohnten Uhrzeit.</p>
+
+<h2>So nutzen Sie eine kostenlose Zurücksetzung</h2>
+<ol>
+  <li>Öffnen Sie <b>Einstellungen → Nutzung</b> (claude.ai/settings/usage) im Web, in Claude Desktop oder in der mobilen Claude-App.</li>
+  <li>Klicken Sie im Abschnitt mit den Zurücksetzungen auf <b>„Kostenlos zurücksetzen“</b>.</li>
+  <li>Bestätigen Sie mit einem weiteren Klick auf <b>„Kostenlos zurücksetzen“</b>.</li>
+</ol>
+<p>Dieselbe Schaltfläche erscheint auch in der Meldung, die Sie beim Erreichen eines Limits sehen.</p>
+<p><b>Claude Code:</b> In Claude Code im Terminal oder in der IDE gibt es die Schaltfläche nicht. Nutzen Sie sie im Browser, in der Desktop-App oder auf dem Smartphone – der wiederhergestellte Verbrauch gilt dann auch in Claude Code, weil sich alle dieselben Limits teilen (mehr unter <a href="claude-code-nutzungslimits.html">Claude-Code-Nutzungslimits</a>).</p>
+
+<h2>Wer Zurücksetzungen erhält und wie oft</h2>
+<p>Anthropic gewährt berechtigten Tarifen Zurücksetzungen <b>gelegentlich</b> – einen festen Zeitplan gibt es nicht. Aktuelles Beispiel ist das <b>Angebot zum Start von Claude Fable 5.2</b> (ab 9. November 2026):</p>
+<ul>
+  <li><b>Max, Ultra, Premium-Team-Plätze und Premium-Plätze in älteren platzbasierten Enterprise-Tarifen</b> erhalten je nach Abo-Dauer einen bis drei Fable-Limit-Resets: weniger als sechs Monate – einen, sechs bis 12 Monate – zwei, mehr als 12 Monate – drei. Sie verfallen am <b>8. März 2027</b> um 23:59 Uhr PT.</li>
+  <li><b>Pro-Tarife und Standard-Team-Plätze</b> erhielten eine Woche Fable-Modelle inklusive (bis zu 50 % der Wochenlimits) sowie einen Fable-Limit-Reset, der am 16. November 2026 verfallen ist.</li>
+  <li>Der <b>Free-Tarif</b>, Standard-Plätze in älteren platzbasierten Enterprise-Tarifen sowie Self-Service- und nutzungsbasierte Enterprise-Tarife sind nicht berechtigt.</li>
+</ul>
+<p>Die Zurücksetzungen zum Start gingen an Konten, die vor dem 9. November 2026 um 10:00 Uhr PT eine bezahlte Abrechnung hatten. Zurücksetzungen haben keinen Geldwert und sind nicht übertragbar.</p>
+
+<h2>Lassen Sie keine Zurücksetzung verfallen</h2>
+<ul>
+  <li>Hat eine Zurücksetzung ein Ablaufdatum, finden Sie es unter <b>Einstellungen → Nutzung</b>; eine ungenutzte Zurücksetzung verfällt nach diesem Datum und dieser Uhrzeit.</li>
+  <li>Wenn Sie Ihren Tarif vor der Nutzung <b>herabstufen oder kündigen</b>, steht sie nicht mehr zur Verfügung.</li>
+  <li>Eine Zurücksetzung erstattet keine bereits abgerechnete zusätzliche Nutzung und ändert Ihr Nutzungsguthaben nicht.</li>
+</ul>
+<p>Gute Momente, um eine Zurücksetzung zu erhalten und zu nutzen: direkt vor einer langen Claude-Code-Sitzung oder wenn Ihr Wochenlimit ein paar Tage vor dem wöchentlichen Zurücksetzen knapp wird – danach ist das Limit wieder voll. Wenn das Limit immer wieder ausgeht, lohnt sich auch ein Blick darauf, <a href="warum-ist-das-claude-limit-so-schnell-erreicht.html">warum das Claude-Limit so schnell erreicht ist</a>.</p>
+
+<div class="cta">
+  <img src="../assets/popup.png" alt="Popup von Usage Meter for Claude mit Sitzungs- und Wochenverbrauch samt Zeitpunkten des Zurücksetzens">
+  <div>
+    <h2>Erinnerung, <em>bevor eine kostenlose Zurücksetzung verfällt</em></h2>
+    <p><b>Usage Meter for Claude</b> ist eine kostenlose Browser-Erweiterung, die Ihren Claude-Verbrauch auf dem Symbol in der Symbolleiste anzeigt. Sie sagt Ihnen, wenn Sie eine kostenlose Zurücksetzung haben, und erinnert Sie, bevor sie verfällt, damit sie nicht ungenutzt bleibt – dazu Sitzungs- und Wochenlimits mit den Zeitpunkten des Zurücksetzens und eine Prognose, wann Sie das Limit erreichen.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Chrome</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Microsoft Edge</a>
+      <a class="btn" href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a>
+    </div>
+    <p class="note">Funktioniert mit Claude Pro, Max und Team. Es wird nichts an den Entwickler gesendet – Ihre Daten bleiben in Ihrem Browser.</p>
+  </div>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Was ist eine Claude-Zurücksetzung (Limit-Reset)?</h3>
+<p>Eine Zurücksetzung ist eine kostenlose Auffüllung Ihres Verbrauchs, die Anthropic berechtigten bezahlten Tarifen gelegentlich gewährt. Je nach Art ist danach Ihr 5-Stunden-Sitzungslimit, Ihr Wochenlimit oder Ihr wöchentlicher Fable-Verbrauch wieder voll.</p>
+<h3>Wie setze ich mein Claude-Limit kostenlos zurück?</h3>
+<p>Öffnen Sie auf claude.ai, in Claude Desktop oder in der mobilen App Einstellungen → Nutzung, klicken Sie im Abschnitt mit den Zurücksetzungen auf „Kostenlos zurücksetzen“ und bestätigen Sie. Dieselbe Schaltfläche erscheint auch in der Meldung, die Sie beim Erreichen eines Limits sehen.</p>
+<h3>Kann ich eine Zurücksetzung in Claude Code nutzen?</h3>
+<p>Die Schaltfläche „Kostenlos zurücksetzen“ gibt es in Claude Code im Terminal oder in der IDE nicht. Nutzen Sie sie auf claude.ai, in Claude Desktop oder in der mobilen App – der wiederhergestellte Verbrauch gilt dann auch in Claude Code, weil die Limits gemeinsam sind.</p>
+<h3>Verfallen Zurücksetzungen?</h3>
+<p>Ja. Hat eine Zurücksetzung ein Ablaufdatum, wird es unter Einstellungen → Nutzung angezeigt, und eine ungenutzte Zurücksetzung verfällt danach. Sie steht außerdem nicht mehr zur Verfügung, wenn Sie vor der Nutzung Ihren Tarif herabstufen oder kündigen.</p>
+<h3>Erhält der Free-Tarif kostenlose Zurücksetzungen?</h3>
+<p>Nein. Die aktuellen Zurücksetzungen zum Fable-Start gehen an die Tarife Pro, Max, Ultra und Team (sowie Premium-Plätze in älteren platzbasierten Enterprise-Tarifen); der Free-Tarif ist nicht berechtigt.</p>
+
+<p class="note" style="margin-top:30px">Quellen (auf Englisch): Claude Help Center – <a href="https://support.claude.com/en/articles/17007452" rel="nofollow">What is a limit reset?</a>, <a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers" rel="nofollow">Claude Fable 5.2 launch offers</a>, <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow">How do usage and length limits work?</a>.</p>
+
+<footer>
+  <p><a href="./">Usage Meter for Claude</a> · <a href="claude-nutzungslimits-pruefen.html">So prüfen Sie Ihre Claude-Nutzungslimits</a> · <a href="warum-ist-das-claude-limit-so-schnell-erreicht.html">Warum das Claude-Limit so schnell erreicht ist</a> · <a href="claude-pro-max-ultra-vergleich.html">Claude Pro vs. Max vs. Ultra</a> · <a href="claude-code-nutzungslimits.html">Claude-Code-Nutzungslimits</a> · <a href="wann-wird-das-claude-limit-zurueckgesetzt.html">Wann das Claude-Limit zurückgesetzt wird</a> · <a href="privacy.html">Datenschutzerklärung</a> · <a href="../feedback.html?t=idea&amp;l=de">Verbesserung vorschlagen</a> · <a href="mailto:usagemeter.claude@gmail.com">usagemeter.claude@gmail.com</a></p>
+  <p style="margin-top:8px">Inoffizielle Erweiterung und Anleitung, nicht mit Anthropic verbunden oder von Anthropic unterstützt. Claude ist eine Marke von Anthropic, PBC.</p>
+</footer>
+</div>
+</body>
+</html>
