@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Check Claude Usage Limits (Session, Weekly, Code)</title>
 <meta name="description" content="See your Claude usage: Settings → Usage on claude.ai shows the 5-hour session and weekly limits with reset times, and /usage works in Claude Code. Plus how to keep it on screen.">
-<link rel="canonical" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limits.html">
+<link rel="canonical" href="https://getusagemeter.com/claude-usage-limits.html">
 <link rel="icon" href="assets/icon.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How to Check Claude Usage Limits (Session, Weekly, Code)">
 <meta property="og:description" content="See your Claude usage: Settings → Usage on claude.ai shows the 5-hour session and weekly limits with reset times, and /usage works in Claude Code. Plus how to keep it on screen.">
-<meta property="og:url" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limits.html">
-<meta property="og:image" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png">
+<meta property="og:url" content="https://getusagemeter.com/claude-usage-limits.html">
+<meta property="og:image" content="https://getusagemeter.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How to Check Your Claude Usage Limits (Session, Weekly & Claude Code)","datePublished":"2026-11-17","dateModified":"2026-11-18","image":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/"},"mainEntityOfPage":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limits.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where can I see my Claude usage limits?","acceptedAnswer":{"@type":"Answer","text":"On claude.ai, open Settings → Usage. It shows progress bars for the 5-hour session limit and your weekly limits, with the next reset time for each. It is available on Pro, Max, Ultra, Team and seat-based Enterprise plans."}},{"@type":"Question","name":"When does the Claude 5-hour session limit reset?","acceptedAnswer":{"@type":"Answer","text":"On paid plans the session window starts with your first message and resets in full five hours later."}},{"@type":"Question","name":"When do Claude weekly limits reset?","acceptedAnswer":{"@type":"Answer","text":"Weekly limits reset at a fixed time each week that is assigned to your account. The exact time is shown in Settings → Usage."}},{"@type":"Question","name":"Does Claude Code use the same limits as claude.ai?","acceptedAnswer":{"@type":"Answer","text":"Yes. Usage on claude.ai, in Claude Code and in Claude Desktop counts towards the same limits. In Claude Code, the /usage command shows a breakdown based on local session history."}},{"@type":"Question","name":"What happens when I hit the Claude usage limit?","acceptedAnswer":{"@type":"Answer","text":"You can wait for the reset time shown in Settings → Usage, or, if usage credits are enabled on your paid plan, keep working and pay for the extra usage."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How to Check Your Claude Usage Limits (Session, Weekly & Claude Code)","datePublished":"2026-11-17","dateModified":"2026-11-18","image":"https://getusagemeter.com/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://getusagemeter.com/"},"mainEntityOfPage":"https://getusagemeter.com/claude-usage-limits.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where can I see my Claude usage limits?","acceptedAnswer":{"@type":"Answer","text":"On claude.ai, open Settings → Usage. It shows progress bars for the 5-hour session limit and your weekly limits, with the next reset time for each. It is available on Pro, Max, Ultra, Team and seat-based Enterprise plans."}},{"@type":"Question","name":"When does the Claude 5-hour session limit reset?","acceptedAnswer":{"@type":"Answer","text":"On paid plans the session window starts with your first message and resets in full five hours later."}},{"@type":"Question","name":"When do Claude weekly limits reset?","acceptedAnswer":{"@type":"Answer","text":"Weekly limits reset at a fixed time each week that is assigned to your account. The exact time is shown in Settings → Usage."}},{"@type":"Question","name":"Does Claude Code use the same limits as claude.ai?","acceptedAnswer":{"@type":"Answer","text":"Yes. Usage on claude.ai, in Claude Code and in Claude Desktop counts towards the same limits. In Claude Code, the /usage command shows a breakdown based on local session history."}},{"@type":"Question","name":"What happens when I hit the Claude usage limit?","acceptedAnswer":{"@type":"Answer","text":"You can wait for the reset time shown in Settings → Usage, or, if usage credits are enabled on your paid plan, keep working and pay for the extra usage."}}]}]</script>
 <style>
   :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
   * { box-sizing: border-box; margin: 0; }
@@ -60,13 +60,17 @@
   .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line, #34302b); border-radius: 999px; color: var(--muted, #cfc9bf); text-decoration: none; }
   .langs span { color: var(--fg, #fff); border-color: var(--accent, #d97757); }
 </style>
-<link rel="alternate" hreflang="en" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limits.html">
-<link rel="alternate" hreflang="sk" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/ako-zistit-limity-claude.html">
-<link rel="alternate" hreflang="cs" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/jak-zjistit-limity-claude.html">
-<link rel="alternate" hreflang="de" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-nutzungslimits-pruefen.html">
-<link rel="alternate" hreflang="it" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/it/come-controllare-i-limiti-di-claude.html">
-<link rel="alternate" hreflang="fr" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/comment-verifier-les-limites-de-claude.html">
-<link rel="alternate" hreflang="x-default" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limits.html">
+<link rel="alternate" hreflang="en" href="https://getusagemeter.com/claude-usage-limits.html">
+<link rel="alternate" hreflang="sk" href="https://getusagemeter.com/sk/ako-zistit-limity-claude.html">
+<link rel="alternate" hreflang="cs" href="https://getusagemeter.com/cs/jak-zjistit-limity-claude.html">
+<link rel="alternate" hreflang="de" href="https://getusagemeter.com/de/claude-nutzungslimits-pruefen.html">
+<link rel="alternate" hreflang="it" href="https://getusagemeter.com/it/come-controllare-i-limiti-di-claude.html">
+<link rel="alternate" hreflang="fr" href="https://getusagemeter.com/fr/comment-verifier-les-limites-de-claude.html">
+<link rel="alternate" hreflang="x-default" href="https://getusagemeter.com/claude-usage-limits.html">
+<!--GC-->
+<script data-goatcounter="https://getusagemeter.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.goatcounter||!goatcounter.count)return;var h=a.href,s=h.indexOf('chromewebstore.google.com')>-1?'chrome':h.indexOf('microsoftedge.microsoft.com')>-1?'edge':h.indexOf('addons.mozilla.org')>-1?'firefox':'';if(s)goatcounter.count({path:'install-'+s,title:'Install '+s+' from '+location.pathname,event:true});});</script>
+<!--/GC-->
 </head>
 <body>
 <div class="wrap">

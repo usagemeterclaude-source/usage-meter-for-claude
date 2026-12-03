@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Limity Claude Code: co se započítává, jak je zkontrolovat a jak ušetřit</title>
 <meta name="description" content="Claude Code sdílí limity tarifů Pro, Max a Ultra s claude.ai. Jak zkontrolovat spotřebu příkazem /usage, proč Claude Code tak rychle vyčerpá 5hodinový i týdenní limit a jak s nimi vydržet déle.">
-<link rel="canonical" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/limity-claude-code.html">
+<link rel="canonical" href="https://getusagemeter.com/cs/limity-claude-code.html">
 <link rel="icon" href="../assets/icon.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Limity Claude Code: co se započítává, jak je zkontrolovat a jak ušetřit">
 <meta property="og:description" content="Claude Code sdílí limity tarifů Pro, Max a Ultra s claude.ai. Jak zkontrolovat spotřebu příkazem /usage, proč Claude Code tak rychle vyčerpá 5hodinový i týdenní limit a jak s nimi vydržet déle.">
-<meta property="og:url" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/limity-claude-code.html">
-<meta property="og:image" content="https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png">
+<meta property="og:url" content="https://getusagemeter.com/cs/limity-claude-code.html">
+<meta property="og:image" content="https://getusagemeter.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Limity Claude Code: co se započítává, jak je zkontrolovat a jak ušetřit","description":"Claude Code sdílí limity tarifů Pro, Max a Ultra s claude.ai. Jak zkontrolovat spotřebu příkazem /usage, proč Claude Code tak rychle vyčerpá 5hodinový i týdenní limit a jak s nimi vydržet déle.","inLanguage":"cs","datePublished":"2026-11-20","dateModified":"2026-11-20","image":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/"},"mainEntityOfPage":"https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/limity-claude-code.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Má Claude Code vlastní limit?","acceptedAnswer":{"@type":"Answer","text":"Ne. S předplatným Pro, Max nebo Ultra sdílí Claude Code stejný 5hodinový limit relace i týdenní limit jako claude.ai a Claude Desktop."}},{"@type":"Question","name":"Jak zjistím svou spotřebu v Claude Code?","acceptedAnswer":{"@type":"Answer","text":"Spusťte /usage. Ukáže spotřebu vašeho tarifu a to, co ji čerpá. Spotřebu ze všech vašich zařízení najdete na claude.ai v Settings → Usage."}},{"@type":"Question","name":"Proč Claude Code vyčerpá můj limit tak rychle?","acceptedAnswer":{"@type":"Answer","text":"Každý požadavek nese celou konverzaci včetně výsledků nástrojů a subagenti, servery MCP a dlouhé relace přidávají další. Nejvíc pomůže vyčistit kontext mezi úkoly a používat lehčí modely."}},{"@type":"Question","name":"Pomůže přepnout na jiný model, když narazím na limit?","acceptedAnswer":{"@type":"Answer","text":"U limitu relace ani u týdenního limitu ne – ty platí pro všechny modely společně. Pomůže jen tehdy, když narazíte na týdenní limit konkrétního modelu."}},{"@type":"Question","name":"Můžu po dosažení limitu pracovat dál?","acceptedAnswer":{"@type":"Answer","text":"Ano, pokud máte u placeného tarifu zapnuté kredity za využití – spotřebu navíc zaplatíte až do měsíčního stropu, který si sami nastavíte. Jinak počkáte na obnovení limitu."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Limity Claude Code: co se započítává, jak je zkontrolovat a jak ušetřit","description":"Claude Code sdílí limity tarifů Pro, Max a Ultra s claude.ai. Jak zkontrolovat spotřebu příkazem /usage, proč Claude Code tak rychle vyčerpá 5hodinový i týdenní limit a jak s nimi vydržet déle.","inLanguage":"cs","datePublished":"2026-11-20","dateModified":"2026-11-20","image":"https://getusagemeter.com/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://getusagemeter.com/"},"mainEntityOfPage":"https://getusagemeter.com/cs/limity-claude-code.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Má Claude Code vlastní limit?","acceptedAnswer":{"@type":"Answer","text":"Ne. S předplatným Pro, Max nebo Ultra sdílí Claude Code stejný 5hodinový limit relace i týdenní limit jako claude.ai a Claude Desktop."}},{"@type":"Question","name":"Jak zjistím svou spotřebu v Claude Code?","acceptedAnswer":{"@type":"Answer","text":"Spusťte /usage. Ukáže spotřebu vašeho tarifu a to, co ji čerpá. Spotřebu ze všech vašich zařízení najdete na claude.ai v Settings → Usage."}},{"@type":"Question","name":"Proč Claude Code vyčerpá můj limit tak rychle?","acceptedAnswer":{"@type":"Answer","text":"Každý požadavek nese celou konverzaci včetně výsledků nástrojů a subagenti, servery MCP a dlouhé relace přidávají další. Nejvíc pomůže vyčistit kontext mezi úkoly a používat lehčí modely."}},{"@type":"Question","name":"Pomůže přepnout na jiný model, když narazím na limit?","acceptedAnswer":{"@type":"Answer","text":"U limitu relace ani u týdenního limitu ne – ty platí pro všechny modely společně. Pomůže jen tehdy, když narazíte na týdenní limit konkrétního modelu."}},{"@type":"Question","name":"Můžu po dosažení limitu pracovat dál?","acceptedAnswer":{"@type":"Answer","text":"Ano, pokud máte u placeného tarifu zapnuté kredity za využití – spotřebu navíc zaplatíte až do měsíčního stropu, který si sami nastavíte. Jinak počkáte na obnovení limitu."}}]}]</script>
 <style>
   :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
   * { box-sizing: border-box; margin: 0; }
@@ -61,13 +61,17 @@
   .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); text-decoration: none; }
   .langs span { color: #fff; border-color: var(--accent); }
 </style>
-<link rel="alternate" hreflang="en" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-code-usage-limits.html">
-<link rel="alternate" hreflang="sk" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/limity-claude-code.html">
-<link rel="alternate" hreflang="cs" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/limity-claude-code.html">
-<link rel="alternate" hreflang="de" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/claude-code-nutzungslimits.html">
-<link rel="alternate" hreflang="it" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/it/limiti-di-claude-code.html">
-<link rel="alternate" hreflang="fr" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/limites-claude-code.html">
-<link rel="alternate" hreflang="x-default" href="https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-code-usage-limits.html">
+<link rel="alternate" hreflang="en" href="https://getusagemeter.com/claude-code-usage-limits.html">
+<link rel="alternate" hreflang="sk" href="https://getusagemeter.com/sk/limity-claude-code.html">
+<link rel="alternate" hreflang="cs" href="https://getusagemeter.com/cs/limity-claude-code.html">
+<link rel="alternate" hreflang="de" href="https://getusagemeter.com/de/claude-code-nutzungslimits.html">
+<link rel="alternate" hreflang="it" href="https://getusagemeter.com/it/limiti-di-claude-code.html">
+<link rel="alternate" hreflang="fr" href="https://getusagemeter.com/fr/limites-claude-code.html">
+<link rel="alternate" hreflang="x-default" href="https://getusagemeter.com/claude-code-usage-limits.html">
+<!--GC-->
+<script data-goatcounter="https://getusagemeter.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.goatcounter||!goatcounter.count)return;var h=a.href,s=h.indexOf('chromewebstore.google.com')>-1?'chrome':h.indexOf('microsoftedge.microsoft.com')>-1?'edge':h.indexOf('addons.mozilla.org')>-1?'firefox':'';if(s)goatcounter.count({path:'install-'+s,title:'Install '+s+' from '+location.pathname,event:true});});</script>
+<!--/GC-->
 </head>
 <body>
 <div class="wrap">

@@ -2,14 +2,14 @@
 
 **See your Claude usage limits right in the browser toolbar** – the 5-hour session limit and the weekly limits, with reset times, a forecast of when you'll run out and alerts before you hit the limit. Includes usage from Claude Code, the Claude desktop app and your phone.
 
-[![Usage Meter for Claude – Claude usage limits in your browser toolbar](assets/og.png)](https://usagemeterclaude-source.github.io/usage-meter-for-claude/)
+[![Usage Meter for Claude – Claude usage limits in your browser toolbar](assets/og.png)](https://getusagemeter.com/)
 
 **Install (free):**
 [Chrome](https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib) ·
 [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog) ·
 [Firefox](https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/)
 
-**Website:** https://usagemeterclaude-source.github.io/usage-meter-for-claude/ · **50-second demo:** https://www.youtube.com/watch?v=JG96MamvYg8
+**Website:** https://getusagemeter.com/ · **50-second demo:** https://www.youtube.com/watch?v=JG96MamvYg8
 
 ## Features
 
@@ -26,22 +26,22 @@ Works with Claude Pro, Max and Team. Free to use; PRO (€0.99/month or €7.99/
 
 ## Privacy
 
-The extension only reads your own usage percentages from claude.ai using the session you are already signed in with. It does not read your conversations, nothing is sent to the developer and there is no analytics. All data stays in your browser. Full [privacy policy](https://usagemeterclaude-source.github.io/usage-meter-for-claude/privacy.html).
+The extension only reads your own usage percentages from claude.ai using the session you are already signed in with. It does not read your conversations, nothing is sent to the developer and there is no analytics. All data stays in your browser. Full [privacy policy](https://getusagemeter.com/privacy.html).
 
 ## Guides
 
-- [How to check your Claude usage limits (session, weekly & Claude Code)](https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limits.html)
-- [Why do I hit the Claude usage limit so fast? 10 reasons and fixes](https://usagemeterclaude-source.github.io/usage-meter-for-claude/why-claude-limit-runs-out.html)
-- [Claude Pro vs Max vs Ultra: how much usage do you get?](https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-pro-vs-max-vs-ultra.html)
-- [Claude Code usage limits explained](https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-code-usage-limits.html)
-- [When does the Claude usage limit reset?](https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-usage-limit-reset.html)
-- [Claude limit resets: how to get and use a free reset](https://usagemeterclaude-source.github.io/usage-meter-for-claude/claude-free-limit-reset.html)
+- [How to check your Claude usage limits (session, weekly & Claude Code)](https://getusagemeter.com/claude-usage-limits.html)
+- [Why do I hit the Claude usage limit so fast? 10 reasons and fixes](https://getusagemeter.com/why-claude-limit-runs-out.html)
+- [Claude Pro vs Max vs Ultra: how much usage do you get?](https://getusagemeter.com/claude-pro-vs-max-vs-ultra.html)
+- [Claude Code usage limits explained](https://getusagemeter.com/claude-code-usage-limits.html)
+- [When does the Claude usage limit reset?](https://getusagemeter.com/claude-usage-limit-reset.html)
+- [Claude limit resets: how to get and use a free reset](https://getusagemeter.com/claude-free-limit-reset.html)
 
-Also in [Slovenčina](https://usagemeterclaude-source.github.io/usage-meter-for-claude/sk/) · [Čeština](https://usagemeterclaude-source.github.io/usage-meter-for-claude/cs/) · [Deutsch](https://usagemeterclaude-source.github.io/usage-meter-for-claude/de/) · [Italiano](https://usagemeterclaude-source.github.io/usage-meter-for-claude/it/) · [Français](https://usagemeterclaude-source.github.io/usage-meter-for-claude/fr/)
+Also in [Slovenčina](https://getusagemeter.com/sk/) · [Čeština](https://getusagemeter.com/cs/) · [Deutsch](https://getusagemeter.com/de/) · [Italiano](https://getusagemeter.com/it/) · [Français](https://getusagemeter.com/fr/)
 
 ## Feedback
 
-Missing something? [Suggest an improvement](https://usagemeterclaude-source.github.io/usage-meter-for-claude/feedback.html?t=idea&l=en) or write to usagemeter.claude@gmail.com.
+Missing something? [Suggest an improvement](https://getusagemeter.com/feedback.html?t=idea&l=en) or write to usagemeter.claude@gmail.com.
 
 ---
 
