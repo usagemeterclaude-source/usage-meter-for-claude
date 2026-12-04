@@ -116,7 +116,7 @@ $('f').addEventListener('submit', async (e) => {
   $('send').disabled = true;
   const data = {
     type, reason: r ? TX.en[r.value] : '', text, email: $('email').value.trim(),
-    version: q.get('v') || '', browser, lang
+    version: (q.get('v') || '') + (q.get('s') ? ' | ' + q.get('s') + (q.get('d') ? ' ' + q.get('d') + 'd' : '') : ''), browser, lang
   };
   const body = new URLSearchParams();
   for (const k in FORM.fields) body.append(FORM.fields[k], data[k] || '');
