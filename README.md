@@ -36,6 +36,7 @@ The extension only reads your own usage percentages from claude.ai using the ses
 - [Claude Code usage limits explained](https://getusagemeter.com/claude-code-usage-limits.html)
 - [When does the Claude usage limit reset?](https://getusagemeter.com/claude-usage-limit-reset.html)
 - [Claude limit resets: how to get and use a free reset](https://getusagemeter.com/claude-free-limit-reset.html)
+- [Claude limit reached after one message?](https://getusagemeter.com/claude-runs-out-after-one-message.html)
 
 Also in [Slovenčina](https://getusagemeter.com/sk/) · [Čeština](https://getusagemeter.com/cs/) · [Deutsch](https://getusagemeter.com/de/) · [Italiano](https://getusagemeter.com/it/) · [Français](https://getusagemeter.com/fr/)
 

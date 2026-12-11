@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limit Claude po jedné zprávě? 7 příčin a řešení</title>
+<meta name="description" content="Claude hlásí limit po jedné zprávě? Nepočítá zprávy, ale objem zpracování. 7 příčin – dlouhé chaty, soubory, Claude Code, týdenní limit – a řešení.">
+<link rel="canonical" href="https://getusagemeter.com/cs/claude-vycerpa-limit-po-jedne-zprave.html">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Limit Claude po jedné zprávě? 7 příčin a řešení">
+<meta property="og:description" content="Claude hlásí limit po jedné zprávě? Nepočítá zprávy, ale objem zpracování. 7 příčin – dlouhé chaty, soubory, Claude Code, týdenní limit – a řešení.">
+<meta property="og:url" content="https://getusagemeter.com/cs/claude-vycerpa-limit-po-jedne-zprave.html">
+<meta property="og:image" content="https://getusagemeter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Limit Claude po jedné zprávě? 7 příčin a řešení","description":"Claude hlásí limit po jedné zprávě? Nepočítá zprávy, ale objem zpracování. 7 příčin – dlouhé chaty, soubory, Claude Code, týdenní limit – a řešení.","inLanguage":"cs","datePublished":"2026-12-11","dateModified":"2026-12-11","image":"https://getusagemeter.com/assets/og.png","author":{"@type":"Organization","name":"Usage Meter for Claude","url":"https://getusagemeter.com/"},"mainEntityOfPage":"https://getusagemeter.com/cs/claude-vycerpa-limit-po-jedne-zprave.html"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Proč Claude hlásí dosažení limitu už po jedné zprávě?","acceptedAnswer":{"@type":"Answer","text":"Claude nepočítá zprávy – počítá, kolik toho musí zpracovat. Jedna zpráva na konci dlouhé konverzace, s velkým souborem nebo se zapnutým Research může spotřebovat hodně. Často byl limit navíc už z velké části vyčerpaný dřívějšími chaty nebo Claude Code ve stejném 5hodinovém okně."}},{"@type":"Question","name":"Používá Claude Code stejný limit jako chat?","acceptedAnswer":{"@type":"Answer","text":"Ano. claude.ai, Claude Code a Claude Desktop se započítávají do stejného 5hodinového i týdenního limitu, takže po relaci programování vám na chat nemusí mnoho zbýt."}},{"@type":"Question","name":"Po 5 hodinách čekání mě Claude pořád blokuje. Proč?","acceptedAnswer":{"@type":"Answer","text":"Nejspíš jste narazili na týdenní limit, ne na 5hodinový limit relace. Týdenní limit se obnovuje v pevně daný čas přidělený vašemu účtu – kdy to bude, uvidíte v Settings → Usage."}},{"@type":"Question","name":"Proč se tarif Free vyčerpá tak rychle?","acceptedAnswer":{"@type":"Answer","text":"V tarifu Free se počet zpráv, které můžete poslat, mění podle aktuální poptávky a placené tarify mají vyšší limity. Dlouhé chaty a soubory bezplatný limit rychle vyčerpají."}},{"@type":"Question","name":"Je hláška „konverzace je příliš dlouhá“ totéž co limit využití?","acceptedAnswer":{"@type":"Answer","text":"Ne. Limit délky určuje, kolik se vejde do jedné konverzace; pomůže nový chat. Limit využití určuje, kolik můžete Claude používat napříč všemi konverzacemi, a pomůže jen počkat na obnovení, kredity za využití nebo vyšší tarif."}}]}]</script>
+<style>
+  :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: radial-gradient(circle at 85% 0, rgba(217,119,87,.25), transparent 35%) no-repeat, var(--bg); color: var(--text); font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; line-height: 1.65; }
+  a { color: var(--accent2); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; gap: 10px; padding: 22px 0; font-weight: 600; }
+  nav a.home { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+  nav img { width: 30px; height: 30px; }
+  nav .links { margin-left: auto; display: flex; gap: 22px; font-size: 14px; font-weight: 400; }
+  nav .links a { color: var(--muted); text-decoration: none; }
+  header { padding: 30px 0 10px; }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.8px; color: #fff; }
+  h1 em, h2 em { font-style: normal; color: var(--accent2); }
+  .meta { color: var(--dim); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 26px; color: #fff; margin: 42px 0 12px; letter-spacing: -.3px; }
+  h3 { font-size: 19px; color: #fff; margin: 24px 0 8px; }
+  p, li { font-size: 17px; }
+  p { margin: 12px 0; }
+  ol, ul { padding-left: 24px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  code, kbd { background: #2e2a26; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font-size: 15px; color: #fff; font-family: Consolas, 'SF Mono', monospace; }
+  .answer { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0; }
+  .answer b { color: #fff; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: #fff; font-weight: 600; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; margin: 36px 0; display: flex; gap: 24px; align-items: center; }
+  .cta img { width: 200px; height: auto; border-radius: 10px; box-shadow: 0 16px 40px rgba(0,0,0,.5); flex: none; }
+  .cta h2 { margin-top: 0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn { display: inline-block; border-radius: 10px; padding: 11px 18px; font-weight: 700; text-decoration: none; color: #fff; border: 1px solid #6b5f55; font-size: 15px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { color: var(--dim); font-size: 13px; padding: 36px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; } h2 { font-size: 22px; }
+    nav .links { display: none; }
+    .cta { flex-direction: column; text-align: center; }
+    .cta .btns { justify-content: center; }
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; font-size: 13px; }
+  .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line, #34302b); border-radius: 999px; color: var(--muted, #cfc9bf); text-decoration: none; }
+  .langs span { color: var(--fg, #fff); border-color: var(--accent, #d97757); }
+</style>
+<link rel="alternate" hreflang="en" href="https://getusagemeter.com/claude-runs-out-after-one-message.html">
+<link rel="alternate" hreflang="sk" href="https://getusagemeter.com/sk/claude-minie-limit-po-jednej-sprave.html">
+<link rel="alternate" hreflang="cs" href="https://getusagemeter.com/cs/claude-vycerpa-limit-po-jedne-zprave.html">
+<link rel="alternate" hreflang="de" href="https://getusagemeter.com/de/claude-limit-nach-einer-nachricht.html">
+<link rel="alternate" hreflang="it" href="https://getusagemeter.com/it/claude-limite-dopo-un-messaggio.html">
+<link rel="alternate" hreflang="fr" href="https://getusagemeter.com/fr/claude-limite-apres-un-message.html">
+<link rel="alternate" hreflang="x-default" href="https://getusagemeter.com/claude-runs-out-after-one-message.html">
+<!--GC-->
+<script data-goatcounter="https://getusagemeter.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.goatcounter||!goatcounter.count)return;var h=a.href,s=h.indexOf('chromewebstore.google.com')>-1?'chrome':h.indexOf('microsoftedge.microsoft.com')>-1?'edge':h.indexOf('addons.mozilla.org')>-1?'firefox':'';if(s)goatcounter.count({path:'install-'+s,title:'Install '+s+' from '+location.pathname,event:true});});</script>
+<!--/GC-->
+</head>
+<body>
+<div class="wrap">
+<nav><a class="home" href="./"><img src="../assets/icon.png" alt="">Usage Meter for Claude</a>
+  <div class="links"><a href="./#features">Funkce</a><a href="jak-zjistit-limity-claude.html">Zkontrolujte své limity</a><a href="./#faq">Časté dotazy</a><a href="privacy.html">Soukromí</a></div></nav>
+
+<header>
+  <h1><em>Claude hlásí limit po jedné zprávě?</em> 7 příčin a řešení</h1>
+  <p class="meta">Aktualizováno 11. prosince 2026 · čtení na 5 minut</p>
+  <div class="langs"><a href="../claude-runs-out-after-one-message.html" hreflang="en" lang="en">English</a><a href="../sk/claude-minie-limit-po-jednej-sprave.html" hreflang="sk" lang="sk">Slovenčina</a><span lang="cs">Čeština</span><a href="../de/claude-limit-nach-einer-nachricht.html" hreflang="de" lang="de">Deutsch</a><a href="../it/claude-limite-dopo-un-messaggio.html" hreflang="it" lang="it">Italiano</a><a href="../fr/claude-limite-apres-un-message.html" hreflang="fr" lang="fr">Français</a></div>
+</header>
+
+<div class="answer">
+  <b>Stručně:</b> Claude <b>nepočítá zprávy</b> – počítá, kolik toho musí zpracovat. Jedna zpráva na konci <b>dlouhé konverzace</b>, s <b>velkým souborem</b>, soubory projektu nebo s <b>Research</b> může stát tolik co desítky krátkých. A limit byl často <b>už z velké části vyčerpaný</b> – dřívějšími chaty nebo <b>Claude Code</b>, který sdílí stejné limity. Pokud nepomohlo ani počkat 5 hodin, narazili jste na <b>týdenní limit</b>.
+</div>
+<!--CTA1--><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 16px;border:1px solid var(--line);border-radius:12px"><img src="../assets/icon.png" width="28" height="28" alt="" style="flex:none"><div style="flex:1;min-width:200px;font-size:16px">Mějte využití Claude <b style="color:#fff">v % přímo na liště prohlížeče</b> dřív, než narazíte na limit.</div><a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Přidat do Chrome – zdarma</a></div><p class="note" style="margin:0 0 20px;text-align:right">také pro <a href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Edge</a> · <a href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a></p><!--/CTA1-->
+
+<h2>Nejdřív: na který limit jste narazili?</h2>
+<p>Otevřete <b>Settings → Usage</b> na claude.ai (nebo v Claude Code spusťte <b>/usage</b>). Placené tarify mají dva limity:</p>
+<table>
+  <tr><th>Limit</th><th>Jak funguje</th></tr>
+  <tr><td>5hodinová relace</td><td>Začíná vaší <b>první</b> zprávou a obnoví se o pět hodin později – ne pět hodin po poslední zprávě.</td></tr>
+  <tr><td>Týdenní</td><td>Platí pro všechny modely dohromady a obnovuje se v pevně daný čas přidělený vašemu účtu. Některé tarify mají navíc samostatný týdenní limit pro Fable.</td></tr>
+</table>
+<p>Pokud je týdenní ukazatel plný, nová 5hodinová relace nepomůže – musíte počkat na týdenní obnovení (více v článku <a href="kdy-se-resetuje-limit-claude.html">kdy se obnoví limit Claude</a>).</p>
+
+<h2>7 důvodů, proč jedna zpráva spotřebuje celý limit</h2>
+
+<h3>1. Limit už byl téměř vyčerpaný</h3>
+<p>claude.ai, Claude Code a Claude Desktop se započítávají do <b>stejných</b> limitů. Pokud jste ráno programovali nebo psali s Claude na jiném zařízení, zpráva, která „spotřebovala všechno“, mohla být jen poslední kapkou.</p>
+<p><b>Řešení:</b> zkontrolujte procenta dřív, než se pustíte do něčeho velkého – ne až ve chvíli, kdy se Claude zastaví.</p>
+
+<h3>2. Byl to týdenní limit, ne 5hodinový</h3>
+<p>Týdenní limit se plní postupně během několika dní. Když dojde, zablokuje se i první zpráva v nové relaci – a vypadá to jako „jedna zpráva a konec“.</p>
+<p><b>Řešení:</b> v Settings → Usage uvidíte, kdy se týdenní limit obnoví. Pokud máte placený tarif a k dispozici <a href="bezplatny-reset-limitu-claude.html">bezplatné obnovení limitu</a>, teď je ta správná chvíle ho použít.</p>
+
+<h3>3. „Jedna zpráva“ byla na konci dlouhé konverzace</h3>
+<p>S každou zprávou Claude zpracuje celou dosavadní konverzaci. Krátká otázka v dlouhém vlákně stojí mnohem víc než stejná otázka v novém chatu. Konverzace tak dlouhé, že se starší zprávy automaticky shrnují, spotřebují ještě víc.</p>
+<p><b>Řešení:</b> na nové téma začněte novou konverzaci, a pokud potřebujete kontext, vložte do ní krátké shrnutí.</p>
+
+<h3>4. Velký soubor nebo dlouhý vložený text</h3>
+<p>Počítá se velikost souboru i délka zprávy. Dlouhé PDF, tabulka nebo vložený log udělají z jediné zprávy drahou záležitost – a soubor v konverzaci zůstává, takže ho zaplatíte znovu i v dalších zprávách.</p>
+<p><b>Řešení:</b> přiložte jen ty stránky nebo tu část logu, kterou opravdu potřebujete.</p>
+
+<h3>5. Soubory projektu po pauze</h3>
+<p>Obsah projektu se ukládá do mezipaměti a při opakovaném použití se počítá méně – mezipaměť ale po určité době nečinnosti vyprší. První zpráva po delší pauze tak započítá obsah projektu znovu celý.</p>
+<p><b>Řešení:</b> pokyny projektu držte krátké, soubory, které už nepoužíváte, odstraňte a na projektu pracujte v jednom zátahu.</p>
+
+<h3>6. Research, vyhledávání na webu, nástroje a vysoké úsilí</h3>
+<p>Research, vyhledávání na webu a konektory vnášejí do odpovědi spoustu dalšího textu; artefakty, spouštění kódu a vytváření souborů jsou vícekrokové úlohy. Vyšší úroveň úsilí a rozšířené přemýšlení spotřebují víc tokenů, protože Claude přemýšlí déle.</p>
+<p><b>Řešení:</b> vypněte nástroje, které v daném chatu nepotřebujete, a na jednoduché otázky používejte nižší úroveň úsilí.</p>
+
+<h3>7. Tarif Free</h3>
+<p>V tarifu Free platí limit relace, který se obnovuje každých pět hodin, a počet zpráv, které můžete poslat, <b>se mění podle poptávky</b>. Placené tarify mají vyšší limity. K vyčerpání může stačit jeden dlouhý chat nebo velký soubor.</p>
+<p><b>Řešení:</b> chaty držte krátké a zaměřené – nebo si porovnejte tarify v článku <a href="srovnani-claude-pro-max-ultra.html">Claude Pro vs Max vs Ultra</a>.</p>
+
+<h2>Limit využití vs. „konverzace je příliš dlouhá“</h2>
+<p>Jde o dvě různé věci. <b>Limit délky</b> určuje, kolik se vejde do jedné konverzace (kontextové okno) – nový chat to vyřeší okamžitě. <b>Limit využití</b> určuje, kolik můžete Claude používat napříč všemi konverzacemi – tam pomůže jen počkat na obnovení, kredity za využití (u placených tarifů) nebo vyšší tarif.</p>
+
+<h2>Co dělat hned teď</h2>
+<ol>
+  <li>V <b>Settings → Usage</b> zkontrolujte, zda jde o 5hodinový, nebo týdenní limit, a kdy se obnoví.</li>
+  <li>Pokud máte <b>bezplatné obnovení limitu</b>, můžete ho použít přímo tam („Reset for free“).</li>
+  <li>V placeném tarifu se zapnutými <b>kredity za využití</b> pokračuje vaše práce na kredity, místo aby se zastavila.</li>
+  <li>Po obnovení začněte <b>novou konverzaci</b>, místo abyste pokračovali v té dlouhé.</li>
+</ol>
+<p>Všechny způsoby, jak limit natáhnout, najdete v článku <a href="proc-se-limit-claude-vycerpa-tak-rychle.html">proč se limit Claude vyčerpá tak rychle</a>.</p>
+
+<div class="cta">
+  <img src="../assets/popup.png" alt="Vyskakovací okno Usage Meter for Claude se spotřebou relace a týdenního limitu a s časy obnovení">
+  <div>
+    <h2>Uvidíte limit <em>dřív, než dojde</em></h2>
+    <p><b>Usage Meter for Claude</b> je bezplatné rozšíření prohlížeče, které vám ukazuje spotřebu Claude přímo na ikoně v panelu nástrojů – limity relace a týdenní limity s časy obnovení, spotřebu z Claude Code, aplikace pro počítač i telefonu a předpověď, kdy při současném tempu limit vyčerpáte. Oznámení vás upozorní při 80 % a 95 %, takže vás limit po jedné zprávě už nikdy nepřekvapí.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Přidat do Chrome</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Microsoft Edge</a>
+      <a class="btn" href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a>
+    </div>
+    <p class="note">Funguje s Claude Pro, Max a Team. Vývojáři se nic neodesílá – vaše data zůstávají ve vašem prohlížeči.</p>
+  </div>
+</div>
+
+<h2>Časté dotazy</h2>
+<h3>Proč Claude hlásí dosažení limitu už po jedné zprávě?</h3>
+<p>Claude nepočítá zprávy – počítá, kolik toho musí zpracovat. Jedna zpráva na konci dlouhé konverzace, s velkým souborem nebo se zapnutým Research může spotřebovat hodně. Často byl limit navíc už z velké části vyčerpaný dřívějšími chaty nebo Claude Code ve stejném 5hodinovém okně.</p>
+<h3>Používá Claude Code stejný limit jako chat?</h3>
+<p>Ano. claude.ai, Claude Code a Claude Desktop se započítávají do stejného 5hodinového i týdenního limitu, takže po relaci programování vám na chat nemusí mnoho zbýt.</p>
+<h3>Po 5 hodinách čekání mě Claude pořád blokuje. Proč?</h3>
+<p>Nejspíš jste narazili na týdenní limit, ne na 5hodinový limit relace. Týdenní limit se obnovuje v pevně daný čas přidělený vašemu účtu – kdy to bude, uvidíte v Settings → Usage.</p>
+<h3>Proč se tarif Free vyčerpá tak rychle?</h3>
+<p>V tarifu Free se počet zpráv, které můžete poslat, mění podle aktuální poptávky a placené tarify mají vyšší limity. Dlouhé chaty a soubory bezplatný limit rychle vyčerpají.</p>
+<h3>Je hláška „konverzace je příliš dlouhá“ totéž co limit využití?</h3>
+<p>Ne. Limit délky určuje, kolik se vejde do jedné konverzace; pomůže nový chat. Limit využití určuje, kolik můžete Claude používat napříč všemi konverzacemi, a pomůže jen počkat na obnovení, kredity za využití nebo vyšší tarif.</p>
+
+<p class="note" style="margin-top:30px">Zdroje (v angličtině): Centrum nápovědy Claude – <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow">How do usage and length limits work?</a>, <a href="https://support.claude.com/en/articles/9797557-usage-limit-best-practices" rel="nofollow">Usage limit best practices</a>, <a href="https://support.claude.com/en/articles/8114491-getting-started-with-claude" rel="nofollow">Get started with Claude</a>.</p>
+
+<footer>
+  <p><a href="./">Usage Meter for Claude</a> · <a href="jak-zjistit-limity-claude.html">Jak zkontrolovat limity v Claude</a> · <a href="proc-se-limit-claude-vycerpa-tak-rychle.html">Proč se limit Claude vyčerpá tak rychle</a> · <a href="srovnani-claude-pro-max-ultra.html">Claude Pro vs Max vs Ultra</a> · <a href="limity-claude-code.html">Limity Claude Code</a> · <a href="kdy-se-resetuje-limit-claude.html">Kdy se obnoví limit Claude</a> · <a href="bezplatny-reset-limitu-claude.html">Obnovení limitu Claude: jak ho získat a využít zdarma</a> · <a href="privacy.html">Zásady ochrany soukromí</a> · <a href="../feedback.html?t=idea&amp;l=cs">Navrhnout vylepšení</a> · <a href="mailto:usagemeter.claude@gmail.com">usagemeter.claude@gmail.com</a></p>
+  <p style="margin-top:8px">Neoficiální rozšíření a návod – nejsou nijak spojeny se společností Anthropic ani jí schváleny. Claude je ochranná známka společnosti Anthropic, PBC.</p>
+</footer>
+</div>
+</body>
+</html>

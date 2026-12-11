@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Limit nach einer Nachricht erreicht? 7 Ursachen</title>
+<meta name="description" content="Claude-Limit nach einer Nachricht erreicht? Claude zählt Verarbeitetes, nicht Nachrichten. 7 Ursachen – lange Chats, Dateien, Wochenlimit – und Lösungen.">
+<link rel="canonical" href="https://getusagemeter.com/de/claude-limit-nach-einer-nachricht.html">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Limit nach einer Nachricht erreicht? 7 Ursachen">
+<meta property="og:description" content="Claude-Limit nach einer Nachricht erreicht? Claude zählt Verarbeitetes, nicht Nachrichten. 7 Ursachen – lange Chats, Dateien, Wochenlimit – und Lösungen.">
+<meta property="og:url" content="https://getusagemeter.com/de/claude-limit-nach-einer-nachricht.html">
+<meta property="og:image" content="https://getusagemeter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Claude-Limit nach einer Nachricht erreicht? 7 Ursachen und Lösungen", "description": "Claude-Limit nach einer Nachricht erreicht? Claude zählt, was es verarbeitet – nicht Nachrichten. 7 Ursachen: lange Chats, Dateien, Claude Code, Wochenlimit – und Lösungen.", "inLanguage": "de", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "image": "https://getusagemeter.com/assets/og.png", "author": {"@type": "Organization", "name": "Usage Meter for Claude", "url": "https://getusagemeter.com/"}, "mainEntityOfPage": "https://getusagemeter.com/de/claude-limit-nach-einer-nachricht.html"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum meldet Claude schon nach einer Nachricht, dass das Limit erreicht ist?", "acceptedAnswer": {"@type": "Answer", "text": "Claude zählt keine Nachrichten, sondern wie viel es verarbeiten muss. Eine einzige Nachricht am Ende eines langen Gesprächs, mit einer großen Datei oder mit aktiviertem Research kann sehr viel verbrauchen. Oft war das Limit zudem schon großteils durch frühere Chats oder durch Claude Code im selben 5-Stunden-Fenster aufgebraucht."}}, {"@type": "Question", "name": "Nutzt Claude Code dasselbe Limit wie der Chat?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. claude.ai, Claude Code und Claude Desktop zählen zu denselben 5-Stunden- und Wochenlimits – nach einer Programmiersitzung bleibt für den Chat unter Umständen nur noch wenig übrig."}}, {"@type": "Question", "name": "Ich habe 5 Stunden gewartet und bin immer noch gesperrt. Warum?", "acceptedAnswer": {"@type": "Answer", "text": "Wahrscheinlich haben Sie das Wochenlimit erreicht, nicht das 5-Stunden-Sitzungslimit. Das Wochenlimit wird zu einem festen, Ihrem Konto zugewiesenen Zeitpunkt zurückgesetzt – wann, sehen Sie unter Settings → Usage."}}, {"@type": "Question", "name": "Warum ist das Limit im Free-Tarif so schnell erreicht?", "acceptedAnswer": {"@type": "Answer", "text": "Im Free-Tarif hängt die Zahl der Nachrichten, die Sie senden können, von der aktuellen Auslastung ab; bezahlte Tarife haben höhere Limits. Lange Chats und Dateien verbrauchen das kostenlose Limit schnell."}}, {"@type": "Question", "name": "Ist „Gespräch zu lang“ dasselbe wie das Nutzungslimit?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Das Längenlimit betrifft, wie viel in ein einzelnes Gespräch passt; ein neuer Chat löst das Problem. Das Nutzungslimit betrifft, wie viel Sie Claude über alle Gespräche hinweg nutzen können – hier helfen nur das Warten auf das Zurücksetzen, Nutzungsguthaben oder ein höherer Tarif."}}]}]</script>
+<style>
+  :root { --bg: #1a1816; --card: #24211e; --line: #34302b; --fg: #fff; --text: #e2ddd5; --muted: #cfc9bf; --dim: #9d968c; --accent: #d97757; --accent2: #e08a6a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: radial-gradient(circle at 85% 0, rgba(217,119,87,.25), transparent 35%) no-repeat, var(--bg); color: var(--text); font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; line-height: 1.65; }
+  a { color: var(--accent2); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; gap: 10px; padding: 22px 0; font-weight: 600; }
+  nav a.home { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+  nav img { width: 30px; height: 30px; }
+  nav .links { margin-left: auto; display: flex; gap: 22px; font-size: 14px; font-weight: 400; }
+  nav .links a { color: var(--muted); text-decoration: none; }
+  header { padding: 30px 0 10px; }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.8px; color: #fff; }
+  h1 em, h2 em { font-style: normal; color: var(--accent2); }
+  .meta { color: var(--dim); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 26px; color: #fff; margin: 42px 0 12px; letter-spacing: -.3px; }
+  h3 { font-size: 19px; color: #fff; margin: 24px 0 8px; }
+  p, li { font-size: 17px; }
+  p { margin: 12px 0; }
+  ol, ul { padding-left: 24px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  code, kbd { background: #2e2a26; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font-size: 15px; color: #fff; font-family: Consolas, 'SF Mono', monospace; }
+  .answer { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0; }
+  .answer b { color: #fff; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: #fff; font-weight: 600; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; margin: 36px 0; display: flex; gap: 24px; align-items: center; }
+  .cta img { width: 200px; height: auto; border-radius: 10px; box-shadow: 0 16px 40px rgba(0,0,0,.5); flex: none; }
+  .cta h2 { margin-top: 0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn { display: inline-block; border-radius: 10px; padding: 11px 18px; font-weight: 700; text-decoration: none; color: #fff; border: 1px solid #6b5f55; font-size: 15px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { color: var(--dim); font-size: 13px; padding: 36px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; } h2 { font-size: 22px; }
+    nav .links { display: none; }
+    .cta { flex-direction: column; text-align: center; }
+    .cta .btns { justify-content: center; }
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; font-size: 13px; }
+  .langs a, .langs span { padding: 3px 9px; border: 1px solid var(--line, #34302b); border-radius: 999px; color: var(--muted, #cfc9bf); text-decoration: none; }
+  .langs span { color: var(--fg, #fff); border-color: var(--accent, #d97757); }
+</style>
+<link rel="alternate" hreflang="en" href="https://getusagemeter.com/claude-runs-out-after-one-message.html">
+<link rel="alternate" hreflang="sk" href="https://getusagemeter.com/sk/claude-minie-limit-po-jednej-sprave.html">
+<link rel="alternate" hreflang="cs" href="https://getusagemeter.com/cs/claude-vycerpa-limit-po-jedne-zprave.html">
+<link rel="alternate" hreflang="de" href="https://getusagemeter.com/de/claude-limit-nach-einer-nachricht.html">
+<link rel="alternate" hreflang="it" href="https://getusagemeter.com/it/claude-limite-dopo-un-messaggio.html">
+<link rel="alternate" hreflang="fr" href="https://getusagemeter.com/fr/claude-limite-apres-un-message.html">
+<link rel="alternate" hreflang="x-default" href="https://getusagemeter.com/claude-runs-out-after-one-message.html">
+<!--GC-->
+<script data-goatcounter="https://getusagemeter.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.goatcounter||!goatcounter.count)return;var h=a.href,s=h.indexOf('chromewebstore.google.com')>-1?'chrome':h.indexOf('microsoftedge.microsoft.com')>-1?'edge':h.indexOf('addons.mozilla.org')>-1?'firefox':'';if(s)goatcounter.count({path:'install-'+s,title:'Install '+s+' from '+location.pathname,event:true});});</script>
+<!--/GC-->
+</head>
+<body>
+<div class="wrap">
+<nav><a class="home" href="./"><img src="../assets/icon.png" alt="">Usage Meter for Claude</a>
+  <div class="links"><a href="./#features">Funktionen</a><a href="claude-nutzungslimits-pruefen.html">Limits prüfen</a><a href="./#faq">FAQ</a><a href="privacy.html">Datenschutz</a></div></nav>
+
+<header>
+  <h1><em>Claude-Limit nach einer Nachricht erreicht?</em> 7 Ursachen und Lösungen</h1>
+  <p class="meta">Aktualisiert am 11. Dezember 2026 · 5 Min. Lesezeit</p>
+  <div class="langs"><a href="../claude-runs-out-after-one-message.html" hreflang="en" lang="en">English</a><a href="../sk/claude-minie-limit-po-jednej-sprave.html" hreflang="sk" lang="sk">Slovenčina</a><a href="../cs/claude-vycerpa-limit-po-jedne-zprave.html" hreflang="cs" lang="cs">Čeština</a><span lang="de">Deutsch</span><a href="../it/claude-limite-dopo-un-messaggio.html" hreflang="it" lang="it">Italiano</a><a href="../fr/claude-limite-apres-un-message.html" hreflang="fr" lang="fr">Français</a></div>
+</header>
+
+<div class="answer">
+  <b>Kurz gesagt:</b> Claude <b>zählt keine Nachrichten</b>, sondern wie viel es verarbeiten muss. Eine einzige Nachricht am Ende eines <b>langen Gesprächs</b>, mit einer <b>großen Datei</b>, Projektdateien oder <b>Research</b> kann so viel verbrauchen wie Dutzende kurze. Und oft war das Limit <b>schon großteils aufgebraucht</b> – durch frühere Chats oder durch <b>Claude Code</b>, das dieselben Limits nutzt. Wenn 5 Stunden Warten nicht geholfen haben, haben Sie das <b>Wochenlimit</b> erreicht.
+</div>
+<!--CTA1--><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 16px;border:1px solid var(--line);border-radius:12px"><img src="../assets/icon.png" width="28" height="28" alt="" style="flex:none"><div style="flex:1;min-width:200px;font-size:16px">Sehen Sie Ihre Claude-Nutzung <b style="color:#fff">in % direkt in der Symbolleiste</b>, bevor Sie das Limit erreichen.</div><a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Zu Chrome hinzufügen – kostenlos</a></div><p class="note" style="margin:0 0 20px;text-align:right">auch für <a href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Edge</a> · <a href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a></p><!--/CTA1-->
+
+<h2>Zuerst: Welches Limit haben Sie erreicht?</h2>
+<p>Öffnen Sie auf claude.ai <b>Settings → Usage</b> (oder geben Sie in Claude Code <b>/usage</b> ein). Bezahlte Tarife haben zwei Limits:</p>
+<table>
+  <tr><th>Limit</th><th>So funktioniert es</th></tr>
+  <tr><td>5-Stunden-Sitzungslimit</td><td>Beginnt mit Ihrer <b>ersten</b> Nachricht und wird fünf Stunden später zurückgesetzt – nicht fünf Stunden nach der letzten Nachricht.</td></tr>
+  <tr><td>Wochenlimit</td><td>Gilt für alle Modelle zusammen und wird zu einem festen, Ihrem Konto zugewiesenen Zeitpunkt zurückgesetzt. Manche Tarife haben zusätzlich ein eigenes Wochenlimit für Fable.</td></tr>
+</table>
+<p>Ist der Wochenbalken voll, hilft auch eine neue 5-Stunden-Sitzung nicht – Sie müssen auf das wöchentliche Zurücksetzen warten (mehr dazu unter <a href="wann-wird-das-claude-limit-zurueckgesetzt.html">Wann wird das Claude-Limit zurückgesetzt?</a>).</p>
+
+<h2>7 Gründe, warum eine Nachricht das ganze Limit verbraucht</h2>
+
+<h3>1. Das Limit war schon fast aufgebraucht</h3>
+<p>claude.ai, Claude Code und Claude Desktop zählen zu <b>denselben</b> Limits. Wenn Sie am Vormittag programmiert oder auf einem anderen Gerät gechattet haben, war die Nachricht, die „alles verbraucht“ hat, vielleicht nur der letzte Tropfen.</p>
+<p><b>Lösung:</b> Prüfen Sie den Prozentstand, bevor Sie etwas Großes beginnen – nicht erst, wenn Claude stoppt.</p>
+
+<h3>2. Es war das Wochenlimit, nicht das 5-Stunden-Limit</h3>
+<p>Das Wochenlimit füllt sich über mehrere Tage. Ist es erschöpft, wird schon die erste Nachricht einer neuen Sitzung blockiert – und es sieht aus wie „eine Nachricht und Schluss“.</p>
+<p><b>Lösung:</b> Unter Settings → Usage sehen Sie, wann das Wochenlimit zurückgesetzt wird. Wenn Sie einen bezahlten Tarif und eine <a href="claude-zuruecksetzung-limit-reset.html">kostenlose Zurücksetzung</a> haben, ist jetzt der richtige Moment, sie zu nutzen.</p>
+
+<h3>3. Die „eine Nachricht“ kam am Ende eines langen Gesprächs</h3>
+<p>Bei jeder Nachricht verarbeitet Claude das gesamte bisherige Gespräch. Eine kurze Frage in einem langen Verlauf kostet weit mehr als dieselbe Frage in einem neuen Chat. Gespräche, die so lang sind, dass ältere Nachrichten automatisch zusammengefasst werden, verbrauchen noch mehr.</p>
+<p><b>Lösung:</b> Beginnen Sie für ein neues Thema ein neues Gespräch und fügen Sie bei Bedarf eine kurze Zusammenfassung des bisherigen Kontexts ein.</p>
+
+<h3>4. Eine große Datei oder ein langer eingefügter Text</h3>
+<p>Sowohl die Dateigröße als auch die Länge der Nachricht zählen. Ein langes PDF, eine Tabelle oder ein eingefügtes Log kann eine einzelne Nachricht teuer machen – und die Datei bleibt im Gespräch, sodass spätere Nachrichten erneut dafür bezahlen.</p>
+<p><b>Lösung:</b> Hängen Sie nur die Seiten oder den Teil des Logs an, den Sie wirklich brauchen.</p>
+
+<h3>5. Projektdateien nach einer Pause</h3>
+<p>Projektinhalte werden zwischengespeichert und zählen bei erneuter Verwendung weniger – doch der Zwischenspeicher läuft nach einer Weile ohne Aktivität ab. Ihre erste Nachricht nach einer längeren Pause zählt die Projektinhalte wieder vollständig.</p>
+<p><b>Lösung:</b> Halten Sie die Projektanweisungen kurz, entfernen Sie Dateien, die Sie nicht mehr brauchen, und arbeiten Sie an einem Projekt möglichst am Stück.</p>
+
+<h3>6. Research, Websuche, Tools und hoher Aufwand</h3>
+<p>Research, die Websuche und Konnektoren ziehen viel zusätzlichen Text in die Antwort; Artefakte, das Ausführen von Code und das Erstellen von Dateien sind mehrstufige Aufgaben. Eine höhere Aufwandsstufe und erweitertes Nachdenken verbrauchen mehr Tokens, weil Claude länger nachdenkt.</p>
+<p><b>Lösung:</b> Schalten Sie Tools ab, die Sie in diesem Chat nicht brauchen, und wählen Sie für einfache Fragen eine niedrigere Aufwandsstufe.</p>
+
+<h3>7. Der Free-Tarif</h3>
+<p>Im Free-Tarif gibt es ein Sitzungslimit, das alle fünf Stunden zurückgesetzt wird, und die Zahl der Nachrichten, die Sie senden können, <b>hängt von der aktuellen Auslastung ab</b>. Bezahlte Tarife haben höhere Limits. Ein langer Chat oder eine große Datei kann genügen, um es aufzubrauchen.</p>
+<p><b>Lösung:</b> Halten Sie Chats kurz und fokussiert – oder vergleichen Sie die Tarife unter <a href="claude-pro-max-ultra-vergleich.html">Claude Pro vs. Max vs. Ultra</a>.</p>
+
+<h2>Nutzungslimit vs. „Gespräch zu lang“</h2>
+<p>Das sind zwei verschiedene Dinge. Das <b>Längenlimit</b> betrifft, wie viel in ein einzelnes Gespräch passt (das Kontextfenster) – ein neuer Chat löst das sofort. Das <b>Nutzungslimit</b> betrifft, wie viel Sie Claude über alle Gespräche hinweg nutzen können – hier helfen nur das Warten auf das Zurücksetzen, Nutzungsguthaben (in bezahlten Tarifen) oder ein höherer Tarif.</p>
+
+<h2>Was Sie jetzt tun können</h2>
+<ol>
+  <li>Prüfen Sie unter <b>Settings → Usage</b>, ob es das 5-Stunden- oder das Wochenlimit ist und wann es zurückgesetzt wird.</li>
+  <li>Wenn Sie eine <b>kostenlose Zurücksetzung</b> haben, können Sie sie dort nutzen („Reset for free“).</li>
+  <li>In einem bezahlten Tarif mit aktiviertem <b>Nutzungsguthaben</b> läuft Ihre Arbeit über das Guthaben weiter, statt zu stoppen.</li>
+  <li>Beginnen Sie nach dem Zurücksetzen ein <b>neues Gespräch</b>, statt das lange fortzusetzen.</li>
+</ol>
+<p>Alle Möglichkeiten, mit dem Limit länger auszukommen, finden Sie unter <a href="warum-ist-das-claude-limit-so-schnell-erreicht.html">Warum das Claude-Limit so schnell erreicht ist</a>.</p>
+
+<div class="cta">
+  <img src="../assets/popup.png" alt="Popup von Usage Meter for Claude mit Sitzungs- und Wochenverbrauch samt Zeitpunkten des Zurücksetzens">
+  <div>
+    <h2>Das Limit sehen, <em>bevor es ausgeht</em></h2>
+    <p><b>Usage Meter for Claude</b> ist eine kostenlose Browser-Erweiterung, die Ihren Claude-Verbrauch auf dem Symbol in der Symbolleiste anzeigt – Sitzungs- und Wochenlimits mit den Zeitpunkten des Zurücksetzens, den Verbrauch aus Claude Code, der Desktop-App und vom Smartphone sowie eine Prognose, wann Sie das Limit bei Ihrem aktuellen Tempo erreichen. Eine Benachrichtigung warnt Sie bei 80 % und 95 %, damit Sie das Limit nie nach einer einzigen Nachricht überrascht.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://chromewebstore.google.com/detail/jligjaaoimlmiplpkofebackmpgnjgib">Zu Chrome hinzufügen</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bifgmogjmocglmlbkmgmcjnepfjochog">Microsoft Edge</a>
+      <a class="btn" href="https://addons.mozilla.org/firefox/addon/usage-meter-for-claude-ai/">Firefox</a>
+    </div>
+    <p class="note">Funktioniert mit Claude Pro, Max und Team. Es wird nichts an den Entwickler gesendet – Ihre Daten bleiben in Ihrem Browser.</p>
+  </div>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Warum meldet Claude schon nach einer Nachricht, dass das Limit erreicht ist?</h3>
+<p>Claude zählt keine Nachrichten, sondern wie viel es verarbeiten muss. Eine einzige Nachricht am Ende eines langen Gesprächs, mit einer großen Datei oder mit aktiviertem Research kann sehr viel verbrauchen. Oft war das Limit zudem schon großteils durch frühere Chats oder durch Claude Code im selben 5-Stunden-Fenster aufgebraucht.</p>
+<h3>Nutzt Claude Code dasselbe Limit wie der Chat?</h3>
+<p>Ja. claude.ai, Claude Code und Claude Desktop zählen zu denselben 5-Stunden- und Wochenlimits – nach einer Programmiersitzung bleibt für den Chat unter Umständen nur noch wenig übrig.</p>
+<h3>Ich habe 5 Stunden gewartet und bin immer noch gesperrt. Warum?</h3>
+<p>Wahrscheinlich haben Sie das Wochenlimit erreicht, nicht das 5-Stunden-Sitzungslimit. Das Wochenlimit wird zu einem festen, Ihrem Konto zugewiesenen Zeitpunkt zurückgesetzt – wann, sehen Sie unter Settings → Usage.</p>
+<h3>Warum ist das Limit im Free-Tarif so schnell erreicht?</h3>
+<p>Im Free-Tarif hängt die Zahl der Nachrichten, die Sie senden können, von der aktuellen Auslastung ab; bezahlte Tarife haben höhere Limits. Lange Chats und Dateien verbrauchen das kostenlose Limit schnell.</p>
+<h3>Ist „Gespräch zu lang“ dasselbe wie das Nutzungslimit?</h3>
+<p>Nein. Das Längenlimit betrifft, wie viel in ein einzelnes Gespräch passt; ein neuer Chat löst das Problem. Das Nutzungslimit betrifft, wie viel Sie Claude über alle Gespräche hinweg nutzen können – hier helfen nur das Warten auf das Zurücksetzen, Nutzungsguthaben oder ein höherer Tarif.</p>
+
+<p class="note" style="margin-top:30px">Quellen (auf Englisch): Claude Help Center – <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow">How do usage and length limits work?</a>, <a href="https://support.claude.com/en/articles/9797557-usage-limit-best-practices" rel="nofollow">Usage limit best practices</a>, <a href="https://support.claude.com/en/articles/8114491-getting-started-with-claude" rel="nofollow">Get started with Claude</a>.</p>
+
+<footer>
+  <p><a href="./">Usage Meter for Claude</a> · <a href="claude-nutzungslimits-pruefen.html">So prüfen Sie Ihre Claude-Nutzungslimits</a> · <a href="warum-ist-das-claude-limit-so-schnell-erreicht.html">Warum das Claude-Limit so schnell erreicht ist</a> · <a href="claude-pro-max-ultra-vergleich.html">Claude Pro vs. Max vs. Ultra</a> · <a href="claude-code-nutzungslimits.html">Claude-Code-Nutzungslimits</a> · <a href="wann-wird-das-claude-limit-zurueckgesetzt.html">Wann das Claude-Limit zurückgesetzt wird</a> · <a href="claude-zuruecksetzung-limit-reset.html">Claude-Zurücksetzung: Limit kostenlos zurücksetzen</a> · <a href="privacy.html">Datenschutzerklärung</a> · <a href="../feedback.html?t=idea&amp;l=de">Verbesserung vorschlagen</a> · <a href="mailto:usagemeter.claude@gmail.com">usagemeter.claude@gmail.com</a></p>
+  <p style="margin-top:8px">Inoffizielle Erweiterung und Anleitung, nicht mit Anthropic verbunden oder von Anthropic unterstützt. Claude ist eine Marke von Anthropic, PBC.</p>
+</footer>
+</div>
+</body>
+</html>
